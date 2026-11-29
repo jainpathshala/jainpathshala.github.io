@@ -1,0 +1,167 @@
+// Reader tools: language ticks, theme, reading mode, verse grid, text size, memorise, find.
+// DOM built with createElement/textContent only; no innerHTML, no network, no eval.
+(function () {
+  'use strict';
+  var doc = document, root = doc.documentElement;
+  function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function put(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* ignore */ } }
+  function el(tag, text, attrs) {
+    var n = doc.createElement(tag);
+    if (text) n.textContent = text;
+    if (attrs) Object.keys(attrs).forEach(function (a) { n.setAttribute(a, attrs[a]); });
+    return n;
+  }
+  function all(sel, from) { return Array.prototype.slice.call((from || doc).querySelectorAll(sel)); }
+
+  // ---- theme (all pages)
+  var theme = get('jainism.theme');
+  if (theme === 'dark' || theme === 'light') root.setAttribute('data-theme', theme);
+  var nav = doc.querySelector('.top nav');
+  if (nav) {
+    var tb = el('button', 'Light/Dark', { type: 'button', 'aria-label': 'Switch light and dark theme' });
+    tb.addEventListener('click', function () {
+      var dark = root.getAttribute('data-theme') === 'dark' ||
+        (!root.getAttribute('data-theme') && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+      var next = dark ? 'light' : 'dark';
+      root.setAttribute('data-theme', next); put('jainism.theme', next);
+    });
+    nav.appendChild(tb);
+  }
+
+  // ---- language ticks
+  var KEY = 'jainism.langs4';
+  var boxes = all('[data-lang-toggle]');
+  var allLangs = boxes.map(function (b) { return b.getAttribute('data-lang-toggle'); });
+  function ok(list) { return list.filter(function (c) { return allLangs.indexOf(c) >= 0; }); }
+  function fromUrl() { var m = /[?&]lang=([a-z,\-]*)/.exec(location.search); return m ? ok(m[1].split(',')) : null; }
+  function fromStore() { var v = get(KEY); return v === null ? null : ok(v.split(',')); }
+  function applyLangs(list) {
+    boxes.forEach(function (b) { b.checked = list.indexOf(b.getAttribute('data-lang-toggle')) >= 0; });
+    all('[data-lang]').forEach(function (n) { n.hidden = list.indexOf(n.getAttribute('data-lang')) < 0; });
+  }
+  if (boxes.length) {
+    applyLangs(fromUrl() || fromStore() || allLangs.filter(function (c) { return c !== 'hindi-word-meaning'; }));
+    boxes.forEach(function (b) {
+      b.addEventListener('change', function () {
+        var list = boxes.filter(function (x) { return x.checked; }).map(function (x) { return x.getAttribute('data-lang-toggle'); });
+        put(KEY, list.join(',')); applyLangs(list);
+        if (history.replaceState) history.replaceState(null, '', '?lang=' + list.join(',') + location.hash);
+      });
+    });
+  }
+
+  // ---- reader tools (work pages only)
+  var ol = doc.querySelector('ol.units');
+  if (!ol) return;
+  var items = all('li', ol), n = items.length, cur = 0, one = false, memo = false, scale = 1;
+  var picker = doc.querySelector('.picker');
+  var tools = el('div', null, { 'class': 'tools', role: 'toolbar', 'aria-label': 'Reading tools' });
+  function btn(label, fn, aria) {
+    var b = el('button', label, { type: 'button' });
+    if (aria) b.setAttribute('aria-label', aria);
+    b.addEventListener('click', fn); return b;
+  }
+  var bRead = btn('Reading mode', function () { setOne(!one); });
+  bRead.setAttribute('aria-pressed', 'false');
+  var bMemo = btn('Memorise', function () { setMemo(!memo); });
+  bMemo.setAttribute('aria-pressed', 'false');
+  var bWords = btn('Words', function () {
+    var on = bWords.getAttribute('aria-pressed') !== 'true';
+    bWords.setAttribute('aria-pressed', String(on));
+    all('.wordmap').forEach(function (t) { t.hidden = !on; });
+  });
+  bWords.setAttribute('aria-pressed', 'false');
+  var bPrev = btn('‹ Previous', function () { go(cur - 1); });
+  var bNext = btn('Next ›', function () { go(cur + 1); });
+  var navBox = el('span', null, { 'class': 'nav' });
+  navBox.appendChild(bPrev); navBox.appendChild(bNext);
+  var bGrid = btn('Verses', function () { grid.hidden = !grid.hidden; bGrid.setAttribute('aria-expanded', String(!grid.hidden)); });
+  bGrid.setAttribute('aria-expanded', 'false');
+  var bMinus = btn('A−', function () { setScale(scale - 0.1); }, 'Smaller text');
+  var bPlus = btn('A+', function () { setScale(scale + 0.1); }, 'Larger text');
+  var find = el('input', null, { type: 'search', placeholder: 'Find in text', 'aria-label': 'Find in text' });
+  var count = el('span', '', { 'class': 'count', 'aria-live': 'polite' });
+  [bRead, navBox, bGrid, bMemo].concat(doc.querySelector('.wordmap') ? [bWords] : [], [bMinus, bPlus, find, count]).forEach(function (x) { tools.appendChild(x); });
+  var grid = el('div', null, { 'class': 'grid', hidden: '' });
+  items.forEach(function (li, i) {
+    var id = (li.querySelector('.uid') || {}).textContent || String(i + 1);
+    var t = li.querySelector('.vtitle');
+    var b = el('button', id, { type: 'button', title: t ? t.textContent : 'Verse ' + id });
+    b.addEventListener('click', function () { go(i); if (!one) li.scrollIntoView(); });
+    grid.appendChild(b);
+  });
+  (picker || ol).parentNode.insertBefore(tools, picker ? picker.nextSibling : ol);
+  tools.parentNode.insertBefore(grid, tools.nextSibling);
+
+  function label(i) { return (items[i].querySelector('.uid') || {}).textContent || String(i + 1); }
+  function show() {
+    items.forEach(function (li, i) { li.hidden = one ? i !== cur : li.getAttribute('data-nomatch') === '1'; });
+    all('button', grid).forEach(function (b, i) { if (i === cur) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+    bPrev.disabled = cur <= 0; bNext.disabled = cur >= n - 1;
+    count.textContent = one ? 'Verse ' + label(cur) + ' of ' + n : '';
+  }
+  function go(i) {
+    cur = Math.max(0, Math.min(n - 1, i)); show();
+    if (history.replaceState) history.replaceState(null, '', location.search + '#u-' + label(cur));
+    if (memo) veil(items[cur]);
+  }
+  function setOne(v) {
+    one = v; bRead.setAttribute('aria-pressed', String(v));
+    doc.body.classList.toggle('one', v); find.hidden = v; show();
+    if (v) window.scrollTo(0, 0);
+  }
+  function veil(li) { all('.pada', li).forEach(function (p) { p.classList.remove('shown'); }); }
+  function setMemo(v) {
+    memo = v; bMemo.setAttribute('aria-pressed', String(v));
+    doc.body.classList.toggle('memorise', v); all('.pada').forEach(function (p) { p.classList.remove('shown'); });
+  }
+  all('.pada').forEach(function (p) {
+    p.addEventListener('click', function () { if (memo) p.classList.toggle('shown'); });
+  });
+  function setScale(s) {
+    scale = Math.max(0.8, Math.min(2, Math.round(s * 10) / 10));
+    root.style.setProperty('--orig-size', (1.45 * scale) + 'rem'); put('jainism.scale', String(scale));
+  }
+  var sv = parseFloat(get('jainism.scale')); if (sv) setScale(sv);
+
+  find.addEventListener('input', function () {
+    var q = find.value.trim().toLowerCase(), shown = 0;
+    items.forEach(function (li) {
+      var hit = !q || li.textContent.toLowerCase().indexOf(q) >= 0;
+      li.setAttribute('data-nomatch', hit ? '0' : '1'); if (hit) shown++;
+    });
+    show(); count.textContent = q ? shown + ' of ' + n + ' verses' : '';
+  });
+
+  doc.addEventListener('keydown', function (ev) {
+    if (!one || ev.target === find || ev.altKey || ev.ctrlKey || ev.metaKey) return;
+    if (ev.key === 'ArrowRight' || ev.key === 'ArrowDown') { ev.preventDefault(); go(cur + 1); }
+    else if (ev.key === 'ArrowLeft' || ev.key === 'ArrowUp') { ev.preventDefault(); go(cur - 1); }
+    else if (ev.key === 'Escape') setOne(false);
+  });
+
+  // ---- word meaning popup (hover, focus or tap on a word of the original); off while memorising
+  var tip = el('div', null, { 'class': 'wtip', role: 'tooltip', hidden: '' });
+  doc.body.appendChild(tip);
+  function showTip(w) {
+    if (memo) return;
+    tip.textContent = w.getAttribute('data-g');
+    tip.hidden = false;
+    var r = w.getBoundingClientRect(), tw = tip.offsetWidth;
+    var x = Math.max(8, Math.min(r.left + r.width / 2 - tw / 2, window.innerWidth - tw - 8));
+    var y = r.top - tip.offsetHeight - 8;
+    tip.style.left = (x + window.scrollX) + 'px';
+    tip.style.top = ((y < 8 ? r.bottom + 8 : y) + window.scrollY) + 'px';
+  }
+  function hideTip() { tip.hidden = true; }
+  ol.addEventListener('mouseover', function (ev) { var w = ev.target.closest && ev.target.closest('.w'); if (w) showTip(w); });
+  ol.addEventListener('mouseout', function (ev) { if (ev.target.closest && ev.target.closest('.w')) hideTip(); });
+  ol.addEventListener('focusin', function (ev) { var w = ev.target.closest && ev.target.closest('.w'); if (w) showTip(w); });
+  ol.addEventListener('focusout', hideTip);
+  ol.addEventListener('click', function (ev) { var w = ev.target.closest && ev.target.closest('.w'); if (w) showTip(w); });
+  doc.addEventListener('keydown', function (ev) { if (ev.key === 'Escape') hideTip(); });
+
+  var m = /^#u-(.+)$/.exec(location.hash);
+  if (m) { var idx = items.findIndex(function (li) { return li.id === 'u-' + m[1]; }); if (idx >= 0) { cur = idx; setOne(true); } }
+  show();
+})();

@@ -1,0 +1,98 @@
+/* Devotional theme. Base: warm cream and deep maroon. The five Jain-flag colours appear only as a thin band
+   and small accents; no colour is given a meaning. Dividers use three dots (Ratnatraya). */
+:root{
+  --bg:#fbf6ea;--fg:#241c16;--muted:#6f6455;--accent:#7a1f1f;--line:#e6dcc4;--card:#fffdf7;--soft:#f3e9d0;
+  --f-white:#f4f1ea;--f-red:#b3261e;--f-yellow:#e0a100;--f-green:#2f7d3a;--f-blue:#1f4f9a;
+  --orig-size:1.45rem;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#17130f;--fg:#efe6d4;--muted:#a89a82;--accent:#e6b37a;--line:#322a20;--card:#1f1a14;--soft:#2a2218;--f-white:#d9d4c8}}
+:root[data-theme="dark"]{--bg:#17130f;--fg:#efe6d4;--muted:#a89a82;--accent:#e6b37a;--line:#322a20;--card:#1f1a14;--soft:#2a2218;--f-white:#d9d4c8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+  font:1.0625rem/1.65 "Noto Serif Devanagari","Kohinoor Devanagari","Devanagari Sangam MN","Iowan Old Style",Georgia,serif}
+a{color:var(--accent)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.7rem 1rem;font-family:system-ui,sans-serif}
+.top>a{text-decoration:none;font-weight:700;font-size:1.05rem;letter-spacing:.02em;color:var(--accent)}
+.top nav{display:flex;gap:1rem;align-items:center}
+.top nav a{text-decoration:none;font-size:.9rem}
+.flagband{display:flex;height:5px}.flagband i{flex:1}
+.flagband i:nth-child(1){background:var(--f-white);box-shadow:inset 0 0 0 1px var(--line)}
+.flagband i:nth-child(2){background:var(--f-red)}.flagband i:nth-child(3){background:var(--f-yellow)}
+.flagband i:nth-child(4){background:var(--f-green)}.flagband i:nth-child(5){background:var(--f-blue)}
+main{max-width:46rem;margin:0 auto;padding:1.2rem 1rem 3rem}
+h1{font-size:1.7rem;line-height:1.2;letter-spacing:-.01em;color:var(--accent);text-align:center;margin:1.2rem 0 .6rem}
+h1::after{content:"\2022  \2022  \2022";display:block;font-size:.8rem;letter-spacing:.35em;color:var(--f-yellow);margin-top:.5rem}
+.banner{background:var(--card);border-left:4px solid var(--accent);padding:.5rem .8rem;font-family:system-ui,sans-serif;font-size:.9rem}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:.2rem 1rem;font-family:system-ui,sans-serif;font-size:.9rem;justify-content:center}
+.facts dt{color:var(--muted)} .facts dd{margin:0}
+details{font-family:system-ui,sans-serif;font-size:.9rem;margin:.5rem 0}
+.picker,.tools{font-family:system-ui,sans-serif;font-size:.92rem}
+.picker{padding:.6rem .8rem;background:var(--card);border:1px solid var(--line);border-radius:10px;margin-top:1rem}
+.picker label{margin-right:1rem;white-space:nowrap;display:inline-block}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.7rem 0;position:sticky;top:0;z-index:5;background:var(--bg);padding:.5rem 0;border-bottom:1px solid var(--line)}
+button,.tools input[type=search]{font:inherit;font-size:.9rem;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.3rem .85rem;cursor:pointer}
+button[aria-pressed="true"],button:focus-visible{background:var(--soft);border-color:var(--accent);color:var(--accent)}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--f-blue);outline-offset:2px}
+.tools input[type=search]{cursor:text;min-width:9rem;border-radius:8px}
+.tools .count{color:var(--muted);margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.6rem,1fr));gap:.35rem;margin:.5rem 0 1rem}
+.grid button{border-radius:8px;padding:.35rem 0;text-align:center}
+.grid button[aria-current="true"]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+.units{list-style:none;padding:0;margin:0}
+.units li{position:relative;padding:.7rem 0;border-bottom:1px solid var(--line);text-align:left}
+.one .units li{border-bottom:0;padding:1.6rem 0 1.5rem}
+.one .units li::after{content:"\2022  \2022  \2022";display:block;text-align:center;color:var(--f-yellow);letter-spacing:.35em;font-size:.7rem;margin-top:1.4rem}
+.uid{display:inline-block;font:600 .8rem system-ui,sans-serif;color:var(--bg);background:var(--accent);border-radius:999px;padding:.05rem .6rem;margin-bottom:.4rem}
+.vtitle{font-size:1rem;margin:.1rem 0 .5rem;color:var(--accent);font-weight:600}
+.units p{margin:.35rem 0}
+.orig{font-size:var(--orig-size);line-height:1.75;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem}
+.pada{display:block}
+.memorise .pada{cursor:pointer;color:transparent;background:var(--soft);border-radius:6px;user-select:none;margin:.15rem 0}
+.memorise .pada.shown{color:inherit;background:transparent;user-select:auto}
+.tl{font-style:italic;color:var(--muted)}
+.tr{padding-left:.8rem;border-left:3px solid var(--f-yellow)}
+.tr[data-lang="hindi-explanation"]{border-left-color:var(--f-green)}
+.tr[data-lang="hindi-purpose"]{border-left-color:var(--accent);font-size:.92rem;color:var(--muted)}
+.tr[data-lang="en"]{border-left-color:var(--f-blue)}
+.missing{color:var(--muted);font:italic .85rem system-ui,sans-serif}
+.intro{color:var(--muted)}
+.one .units li{padding-top:.6rem}
+.one .nav{display:flex}
+.nav{display:none;gap:.5rem}
+.credits{font-family:system-ui,sans-serif;font-size:.85rem;color:var(--muted);margin-top:2rem}
+.works,.sources{padding-left:1.1rem}.works li,.sources li{margin:.8rem 0}
+.howto li{margin:.4rem 0}.note{font-family:system-ui,sans-serif;font-size:.85rem;color:var(--muted)}
+.tag{font:600 .7rem system-ui,sans-serif;background:var(--line);padding:.1rem .4rem;border-radius:3px}
+footer{max-width:46rem;margin:0 auto;padding:1rem;color:var(--muted);font:.8rem system-ui,sans-serif}
+.w{border-bottom:1px dotted var(--muted);cursor:help;border-radius:3px}
+.w:hover,.w:focus{background:var(--soft);outline:none}
+.memorise .w{border-bottom:0;cursor:inherit}
+.wtip{position:absolute;z-index:20;max-width:16rem;background:var(--accent);color:var(--bg);font:.9rem/1.35 system-ui,sans-serif;padding:.35rem .6rem;border-radius:8px;pointer-events:none;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.wordmap{width:100%;border-collapse:collapse;margin:.4rem 0;font-size:.95rem}
+.wordmap caption{text-align:left;font:600 .8rem system-ui,sans-serif;color:var(--muted);padding-bottom:.2rem}
+.wordmap td{border-top:1px solid var(--line);padding:.25rem .5rem;vertical-align:top}
+.wordmap .nomatch td:first-child{color:var(--muted);font-style:italic}
+.wordmap td:first-child{width:35%;white-space:nowrap}
+[hidden]{display:none!important}
+@media (max-width:520px){body{font-size:1rem}.orig{padding:.7rem .8rem}}
+
+.subtitle{text-align:center;color:var(--muted);margin:0 0 .8rem;font-size:.95rem}
+button,.tools input[type=search]{min-height:2.75rem}
+.grid button{min-height:2.75rem}
+button{transition:transform 100ms ease-out,background-color 120ms ease,border-color 120ms ease}
+button:active{transform:scale(.97)}
+.top nav a{display:inline-block;padding:.7rem .3rem}
+@media (hover:none){.w:hover{background:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}button:active{transform:none}}
+@media (prefers-contrast:more){:root{--line:#8a7d68;--muted:#4a4136}.orig,.picker{border-color:var(--fg)}}
+@media (hover:hover) and (pointer:fine){button:hover{background:var(--soft);border-color:var(--accent);color:var(--accent)}}
+
+/* Book item pages (scripts/build_book.py): each line has a numbered anchor */
+.lines p{margin:0;font-size:1.25rem;line-height:1.8;scroll-margin-top:4rem;padding-inline-end:.5rem}
+.lines p:target{background:var(--soft);outline:2px solid var(--fg)}
+.lines .pg{color:var(--muted);font-size:.9rem}
+.ln{font:.8125rem system-ui,sans-serif;color:var(--muted);text-decoration:none;margin-inline-end:.5rem;display:inline-block;min-width:2.75rem;min-height:2.75rem;line-height:2.75rem;text-align:center;vertical-align:middle}
+.crumb,.chips{font:.85rem system-ui,sans-serif}.chips span{margin-inline-end:.4rem}
+.pn{display:flex;justify-content:space-between;gap:1rem;font:.9rem system-ui,sans-serif;margin:1.5rem 0}
+.pn a,.crumb a,footer a{display:inline-block;padding:.5rem .25rem;min-height:2.75rem}
