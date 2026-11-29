@@ -96,3 +96,7 @@ button:active{transform:scale(.97)}
 .crumb,.chips{font:.85rem system-ui,sans-serif}.chips span{margin-inline-end:.4rem}
 .pn{display:flex;justify-content:space-between;gap:1rem;font:.9rem system-ui,sans-serif;margin:1.5rem 0}
 .pn a,.crumb a,footer a{display:inline-block;padding:.5rem .25rem;min-height:2.75rem}
+.lines p.c{text-align:center}.lines p.r{text-align:end}
+.bsearch{font-family:system-ui,sans-serif;margin:1rem 0}.bsearch label{display:block;font-size:.9rem;margin-bottom:.3rem}
+.bsearch input{width:100%;font:inherit;font-size:1.05rem;padding:.6rem .8rem;min-height:2.75rem;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
+.lines p.m{font-size:.9375rem;line-height:1.6;color:var(--muted);margin-top:.9rem}
