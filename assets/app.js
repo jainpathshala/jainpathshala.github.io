@@ -20,14 +20,15 @@
   var nav = doc.querySelector('.top nav');
   all('.top nav a').forEach(function (a) { var p = a.pathname, here = location.pathname; if (p === here || (p.slice(-11) === '/index.html' && p !== '/index.html' && here.indexOf(p.slice(0, -10)) === 0)) a.setAttribute('aria-current', 'page'); });
   if (nav) {
-    var tb = el('button', '\u25D0 Theme', { type: 'button', 'aria-label': 'Switch light and dark theme', 'class': 'themebtn' });
+    var tb = el('button', '\u25D0', { type: 'button', 'aria-label': 'Switch light and dark theme', 'class': 'themebtn' });
+    var lb = el('span', ' Theme', { 'class': 'lbl' }); tb.appendChild(lb);
     tb.addEventListener('click', function () {
       var dark = root.getAttribute('data-theme') === 'dark' ||
         (!root.getAttribute('data-theme') && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
       var next = dark ? 'light' : 'dark';
       root.setAttribute('data-theme', next); put('jainism.theme', next); put('jainlearn:theme', next);
     });
-    nav.appendChild(tb);
+    (doc.querySelector('.top') || nav).appendChild(tb);
   }
 
   // ---- book lines: tap or press Enter on a line to report a correction for it (opens the Learn report form)
