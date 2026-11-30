@@ -100,3 +100,8 @@ button:active{transform:scale(.97)}
 .bsearch{font-family:system-ui,sans-serif;margin:1rem 0}.bsearch label{display:block;font-size:.9rem;margin-bottom:.3rem}
 .bsearch input{width:100%;font:inherit;font-size:1.05rem;padding:.6rem .8rem;min-height:2.75rem;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
 .lines p.m{font-size:.9375rem;line-height:1.6;color:var(--muted);margin-top:.9rem}
+a.tag{text-decoration:none;color:var(--fg);display:inline-block;margin:.15rem .4rem .15rem 0;padding:.35rem .6rem;min-height:2.75rem;line-height:2rem;box-sizing:border-box}
+a.tag:hover,a.tag:focus-visible{text-decoration:underline}
+.tbl{width:100%;border-collapse:collapse;margin:.4rem 0}.tbl th,.tbl td{border-top:1px solid var(--line);padding:.35rem .5rem;text-align:start;vertical-align:top}.tbl thead th{font-weight:600}
+.t24{columns:2;column-gap:1.5rem;padding-inline-start:0;list-style:none}.t24 li{break-inside:avoid;margin:.2rem 0}.t24 a{display:block;min-height:2.75rem;padding:.5rem 0}
+@media (max-width:420px){.t24{columns:1}}
