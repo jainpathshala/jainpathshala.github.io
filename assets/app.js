@@ -18,8 +18,9 @@
   var lt = get('jainlearn:theme'), theme = (lt === 'dark' || lt === 'light') ? lt : (lt === 'system' ? null : get('jainism.theme'));
   if (theme === 'dark' || theme === 'light') root.setAttribute('data-theme', theme);
   var nav = doc.querySelector('.top nav');
+  all('.top nav a').forEach(function (a) { var p = a.pathname, here = location.pathname; if (p === here || (p.slice(-11) === '/index.html' && p !== '/index.html' && here.indexOf(p.slice(0, -10)) === 0)) a.setAttribute('aria-current', 'page'); });
   if (nav) {
-    var tb = el('button', 'Light/Dark', { type: 'button', 'aria-label': 'Switch light and dark theme' });
+    var tb = el('button', '\u25D0 Theme', { type: 'button', 'aria-label': 'Switch light and dark theme', 'class': 'themebtn' });
     tb.addEventListener('click', function () {
       var dark = root.getAttribute('data-theme') === 'dark' ||
         (!root.getAttribute('data-theme') && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
