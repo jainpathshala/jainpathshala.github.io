@@ -165,3 +165,4 @@ a.tag.subj{line-height:1.3;display:inline-flex;align-items:center;padding:.2rem 
 .hide-sa .vc .sa,.hide-hi .vc .hi{display:none}
 .hide-sa .vc .hi{border-top:0;padding-top:0;margin-top:.7rem;font-size:1.2rem;color:var(--fg)}
 .vj{margin:.4rem 0 1rem}.vj summary{min-height:2.75rem;display:inline-flex;align-items:center;padding:.3rem .9rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);cursor:pointer;font:.95rem system-ui,sans-serif}
+.vh .lk{margin-inline-start:auto;color:var(--accent);min-height:2.75rem;display:inline-flex;align-items:center}
