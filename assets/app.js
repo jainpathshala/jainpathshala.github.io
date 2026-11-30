@@ -64,6 +64,40 @@
     sec.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target.id && /^l\d+$/.test(e.target.id)) pick(e.target); });
   }
 
+  // ---- book page reading mode and position marker (this device only; keys 'jainism.rm', 'jainism.last', 'jainism.pos.<item>')
+  if (sec) {
+    var item = sec.getAttribute('data-item'), strip = doc.querySelector('.strip');
+    var setRM = function (on) { root.classList.toggle('rm', on); put('jainism.rm', on ? 'on' : 'off'); if (rmb) { rmb.setAttribute('aria-pressed', String(on)); rmb.textContent = on ? 'Show page frame' : 'Reading mode'; } };
+    var rmb = el('button', 'Reading mode', { type: 'button', 'aria-pressed': 'false', 'class': 'rmbtn' });
+    if (strip) strip.appendChild(rmb);
+    rmb.addEventListener('click', function () { setRM(!root.classList.contains('rm')); });
+    setRM(get('jainism.rm') === 'on');
+    put('jainism.last', JSON.stringify({ id: item, t: sec.getAttribute('data-title') }));
+    var saved = parseInt(get('jainism.pos.' + item), 10), lines = all('.lines p[id^="l"]'), mark = el('p', '', { 'class': 'posmark', role: 'status', hidden: '' });
+    doc.body.appendChild(mark);
+    if (saved > 1 && !location.hash) {
+      var tgt = doc.getElementById('l' + saved);
+      if (tgt) { tgt.scrollIntoView({ block: 'start' }); mark.textContent = 'Resumed where you stopped (line ' + saved + ').'; mark.hidden = false; setTimeout(function () { mark.hidden = true; }, 4000); }
+    }
+    var tmr = null;
+    window.addEventListener('scroll', function () {
+      if (tmr) return;
+      tmr = setTimeout(function () {
+        tmr = null; var top = 0;
+        for (var i = 0; i < lines.length; i++) { if (lines[i].getBoundingClientRect().top >= 60) { top = parseInt(lines[i].id.slice(1), 10); break; } }
+        if (top) put('jainism.pos.' + item, String(top));
+      }, 400);
+    }, { passive: true });
+  }
+  // book index: link back to the last item read
+  if (doc.getElementById('sections-h')) {
+    var last = null; try { last = JSON.parse(get('jainism.last') || 'null'); } catch (e2) { last = null; }
+    if (last && /^[0-9a-z-]+$/i.test(last.id || '')) {
+      var cp = el('p', '', { 'class': 'continue' }), ca = el('a', 'Continue reading: ' + String(last.t || last.id), { href: last.id + '.html' });
+      cp.appendChild(ca); var h = doc.getElementById('sections-h'); h.parentNode.insertBefore(cp, h);
+    }
+  }
+
   // ---- text size (shared with Learn: 'jainlearn:text' = 100|115|130, applied as the page font size)
   var ts = get('jainlearn:text'); if (ts === '115' || ts === '130') root.style.fontSize = ts + '%';
   var szb = all('.sizes button');
