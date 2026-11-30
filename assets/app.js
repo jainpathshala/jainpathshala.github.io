@@ -47,6 +47,15 @@
     sec.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target.id && /^l\d+$/.test(e.target.id)) pick(e.target); });
   }
 
+  // ---- text size (shared with Learn: 'jainlearn:text' = 100|115|130, applied as the page font size)
+  var ts = get('jainlearn:text'); if (ts === '115' || ts === '130') root.style.fontSize = ts + '%';
+  var szb = all('.sizes button');
+  function paintSizes() { var cur = root.style.fontSize ? root.style.fontSize.replace('%', '') : '100'; szb.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-ts') === cur)); }); }
+  szb.forEach(function (b) { b.addEventListener('click', function () { var v = b.getAttribute('data-ts'); root.style.fontSize = v === '100' ? '' : v + '%'; put('jainlearn:text', v); paintSizes(); }); });
+  paintSizes();
+  // jump menu closes after choosing
+  all('.jump a').forEach(function (a) { a.addEventListener('click', function () { var d = a.closest('details'); if (d) d.removeAttribute('open'); }); });
+
   // ---- language ticks
   var KEY = 'jainism.langs4';
   var boxes = all('[data-lang-toggle]');
