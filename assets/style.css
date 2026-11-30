@@ -1,16 +1,18 @@
 /* Devotional theme. Base: warm cream and deep maroon. The five Jain-flag colours appear only as a thin band
    and small accents; no colour is given a meaning. Dividers use three dots (Ratnatraya). */
+/* Tokens mirror app/learn/theme.css (one palette for Learn and these pages). Keep the two in step; scripts/check_learn.py checks the Learn side. */
 :root{
-  --bg:#fbf6ea;--fg:#241c16;--muted:#6f6455;--accent:#7a1f1f;--line:#e6dcc4;--card:#fffdf7;--soft:#f3e9d0;
+  --bg:#FBF6EC;--fg:#1F1A14;--muted:#5A4E40;--accent:#B45309;--line:#E4D8C3;--card:#FFFFFF;--soft:#F6E7D0;
   --f-white:#f4f1ea;--f-red:#b3261e;--f-yellow:#e0a100;--f-green:#2f7d3a;--f-blue:#1f4f9a;
   --orig-size:1.45rem;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#17130f;--fg:#efe6d4;--muted:#a89a82;--accent:#e6b37a;--line:#322a20;--card:#1f1a14;--soft:#2a2218;--f-white:#d9d4c8}}
-:root[data-theme="dark"]{--bg:#17130f;--fg:#efe6d4;--muted:#a89a82;--accent:#e6b37a;--line:#322a20;--card:#1f1a14;--soft:#2a2218;--f-white:#d9d4c8}
+  --bg:#1D1812;--fg:#F3EADB;--muted:#CDBFA9;--accent:#F0A95B;--line:#4A3F31;--card:#262019;--soft:#3A2C1A;--f-white:#d9d4c8}}
+:root[data-theme="dark"]{--bg:#1D1812;--fg:#F3EADB;--muted:#CDBFA9;--accent:#F0A95B;--line:#4A3F31;--card:#262019;--soft:#3A2C1A;--f-white:#d9d4c8}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);
-  font:1.0625rem/1.65 "Noto Serif Devanagari","Kohinoor Devanagari","Devanagari Sangam MN","Iowan Old Style",Georgia,serif}
+body{margin:0;background:var(--bg);color:var(--fg);min-height:100dvh;
+  font:1.125rem/1.65 ui-rounded,-apple-system,system-ui,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Kohinoor Devanagari","Devanagari Sangam MN",sans-serif}
+.lines,.orig,[lang="hi"]{font-family:"Noto Serif Devanagari","Kohinoor Devanagari","Devanagari Sangam MN","Noto Sans Devanagari",serif}
 a{color:var(--accent)}
 .top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.7rem 1rem;font-family:system-ui,sans-serif}
 .top>a{text-decoration:none;font-weight:700;font-size:1.05rem;letter-spacing:.02em;color:var(--accent)}
@@ -21,8 +23,7 @@ a{color:var(--accent)}
 .flagband i:nth-child(2){background:var(--f-red)}.flagband i:nth-child(3){background:var(--f-yellow)}
 .flagband i:nth-child(4){background:var(--f-green)}.flagband i:nth-child(5){background:var(--f-blue)}
 main{max-width:46rem;margin:0 auto;padding:1.2rem 1rem 3rem}
-h1{font-size:1.7rem;line-height:1.2;letter-spacing:-.01em;color:var(--accent);text-align:center;margin:1.2rem 0 .6rem}
-h1::after{content:"\2022  \2022  \2022";display:block;font-size:.8rem;letter-spacing:.35em;color:var(--f-yellow);margin-top:.5rem}
+h1{font-size:1.75rem;line-height:1.25;margin:.25rem 0 1.25rem;color:var(--fg)}
 .banner{background:var(--card);border-left:4px solid var(--accent);padding:.5rem .8rem;font-family:system-ui,sans-serif;font-size:.9rem}
 .facts{display:grid;grid-template-columns:max-content 1fr;gap:.2rem 1rem;font-family:system-ui,sans-serif;font-size:.9rem;justify-content:center}
 .facts dt{color:var(--muted)} .facts dd{margin:0}
@@ -33,7 +34,7 @@ details{font-family:system-ui,sans-serif;font-size:.9rem;margin:.5rem 0}
 .tools{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.7rem 0;position:sticky;top:0;z-index:5;background:var(--bg);padding:.5rem 0;border-bottom:1px solid var(--line)}
 button,.tools input[type=search]{font:inherit;font-size:.9rem;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.3rem .85rem;cursor:pointer}
 button[aria-pressed="true"],button:focus-visible{background:var(--soft);border-color:var(--accent);color:var(--accent)}
-button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--f-blue);outline-offset:2px}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .tools input[type=search]{cursor:text;min-width:9rem;border-radius:8px}
 .tools .count{color:var(--muted);margin-left:auto}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.6rem,1fr));gap:.35rem;margin:.5rem 0 1rem}
@@ -105,3 +106,8 @@ a.tag:hover,a.tag:focus-visible{text-decoration:underline}
 .tbl{width:100%;border-collapse:collapse;margin:.4rem 0}.tbl th,.tbl td{border-top:1px solid var(--line);padding:.35rem .5rem;text-align:start;vertical-align:top}.tbl thead th{font-weight:600}
 .t24{columns:2;column-gap:1.5rem;padding-inline-start:0;list-style:none}.t24 li{break-inside:avoid;margin:.2rem 0}.t24 a{display:block;min-height:2.75rem;padding:.5rem 0}
 @media (max-width:420px){.t24{columns:1}}
+.top>a{white-space:nowrap}
+.t24 a{text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.5rem .8rem;color:var(--fg)}
+.t24 a span[lang=en]{color:var(--accent);font-weight:600}
+.t24 li{margin:.4rem 0}
+.subtitle{text-align:start;color:var(--muted)}
