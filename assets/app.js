@@ -29,6 +29,23 @@
     nav.appendChild(tb);
   }
 
+  // ---- book lines: tap or press Enter on a line to report a correction for it (opens the Learn report form)
+  var sec = doc.querySelector('.lines[data-item]');
+  if (sec) {
+    var bar = el('p', '', { 'class': 'linebar', role: 'status', hidden: '' });
+    var lab = el('span'), rep = el('a', 'Report a correction on this line');
+    bar.appendChild(lab); bar.appendChild(rep); doc.body.appendChild(bar);
+    var pick = function (p) {
+      all('.lines p.sel').forEach(function (x) { x.classList.remove('sel'); });
+      p.classList.add('sel'); var n = p.id.slice(1);
+      lab.textContent = 'Line ' + n + ' selected. ';
+      rep.href = '../index.html#r=report/' + sec.getAttribute('data-item') + '/' + n + '/' + encodeURIComponent(sec.getAttribute('data-title'));
+      bar.hidden = false;
+    };
+    sec.addEventListener('click', function (e) { var p = e.target.closest && e.target.closest('p[id^="l"]'); if (p) pick(p); });
+    sec.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target.id && /^l\d+$/.test(e.target.id)) pick(e.target); });
+  }
+
   // ---- language ticks
   var KEY = 'jainism.langs4';
   var boxes = all('[data-lang-toggle]');
