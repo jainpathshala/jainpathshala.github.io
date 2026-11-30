@@ -31,6 +31,22 @@
     (doc.querySelector('.top') || nav).appendChild(tb);
   }
 
+
+  // ---- Bhaktamar page: language layers (Sanskrit / Hindi; at least one stays on; choice kept on this device) and the OCR draft note
+  var lay = doc.getElementById('layers');
+  if (lay) {
+    var apply = function () { ['sa', 'hi'].forEach(function (l) { var on = get('jainlearn:layer-' + l) !== 'off'; root.classList.toggle('hide-' + l, !on); var b = lay.querySelector('[data-l=' + l + ']'); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }); };
+    apply();
+    lay.addEventListener('click', function (ev) {
+      var b = ev.target.closest('[data-l]'); if (!b) return;
+      var l = b.getAttribute('data-l'), other = l === 'sa' ? 'hi' : 'sa';
+      if (get('jainlearn:layer-' + l) !== 'off' && get('jainlearn:layer-' + other) === 'off') return;
+      put('jainlearn:layer-' + l, get('jainlearn:layer-' + l) === 'off' ? 'on' : 'off'); apply();
+    });
+    var dc = doc.querySelector('.st1 .chip'), why = doc.getElementById('why');
+    if (dc && why) dc.addEventListener('click', function () { why.hidden = !why.hidden; dc.setAttribute('aria-expanded', !why.hidden); });
+  }
+
   // ---- book lines: tap or press Enter on a line to report a correction for it (opens the Learn report form)
   var sec = doc.querySelector('.lines[data-item]');
   if (sec) {
