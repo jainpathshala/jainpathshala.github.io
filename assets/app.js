@@ -14,7 +14,8 @@
   function all(sel, from) { return Array.prototype.slice.call((from || doc).querySelectorAll(sel)); }
 
   // ---- theme (all pages)
-  var theme = get('jainism.theme');
+  // Same origin as the Learn app: its choice ('jainlearn:theme' = system|light|dark) wins, so the theme does not flip when moving between the two
+  var lt = get('jainlearn:theme'), theme = (lt === 'dark' || lt === 'light') ? lt : (lt === 'system' ? null : get('jainism.theme'));
   if (theme === 'dark' || theme === 'light') root.setAttribute('data-theme', theme);
   var nav = doc.querySelector('.top nav');
   if (nav) {
@@ -23,7 +24,7 @@
       var dark = root.getAttribute('data-theme') === 'dark' ||
         (!root.getAttribute('data-theme') && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
       var next = dark ? 'light' : 'dark';
-      root.setAttribute('data-theme', next); put('jainism.theme', next);
+      root.setAttribute('data-theme', next); put('jainism.theme', next); put('jainlearn:theme', next);
     });
     nav.appendChild(tb);
   }
