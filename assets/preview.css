@@ -34,3 +34,47 @@ td,th{overflow-wrap:anywhere}
 main li>a,main p>a:only-child,main dd>a:only-child,main td>a{display:inline-block;min-width:2.75rem;padding-block:.6rem}
 .crumb a,.pn a,footer a{min-height:2.75rem;min-width:2.75rem}
 main .meta a,main li>b>a{display:inline-block;min-width:2.75rem;padding-block:.6rem}
+/* White marble and torana (chosen 2026-12-10). Art is decorative: our own drawing, no figures or sacred emblems. */
+button,.prefs button,.prefs select,.aabtn,input[type=search]{border-color:var(--ctl)}
+.top{flex-wrap:wrap;justify-content:space-between}
+.menubtn{min-height:2.75rem;margin-inline-start:auto;border-radius:8px;font-size:1rem}
+.menu{order:4;flex:1 0 100%;padding:.5rem 0 1rem}
+.menu[hidden]{display:none}
+.top .menu nav{display:block;order:0}
+.top .menu nav a{display:flex;min-height:3rem;border-radius:0;border-bottom:1px solid var(--line);white-space:normal;padding:0 .25rem}
+.menu .prefs{justify-content:flex-start;padding:0;margin-top:1rem}
+.menu .themebtn{margin:0;border-radius:8px}.menu .themebtn .lbl{display:inline}
+.menufoot{display:flex;flex-wrap:wrap;gap:0 1.25rem}.menufoot a{display:inline-flex;align-items:center;min-height:2.75rem}
+body.menuopen>main,body.menuopen>footer{display:none}
+main h1{text-align:center;font-size:min(1.75rem,9vw);overflow-wrap:break-word}
+main h1:not(.sr)::before{content:"";display:block;height:2.25rem;margin-bottom:.35rem;background:var(--art);-webkit-mask:url(torana-small.svg) center/contain no-repeat;mask:url(torana-small.svg) center/contain no-repeat}
+.crumb{justify-content:center}
+.gate{max-width:26rem;margin:0 auto}
+.scene{display:block;width:100%;height:auto;fill:none;stroke:var(--art);stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}
+.scene .s{fill:var(--card)}.scene rect[class^=f]{stroke:none}.scene .edge{fill:none;stroke-width:.8}
+.scene .f0{fill:var(--f-white)}.scene .f1{fill:var(--f-red)}.scene .f2{fill:var(--f-yellow)}.scene .f3{fill:var(--f-green)}.scene .f4{fill:var(--f-blue)}
+.gate h1{margin:.6rem 0 .5rem;font-family:Georgia,"Iowan Old Style",serif}
+.mangal{list-style:none;margin:0 auto;padding:.4rem 0;max-width:26rem;border-block:1px solid var(--art);display:grid;grid-template-columns:repeat(8,1fr)}
+.mangal li{margin:0}.mangal svg{display:block;width:100%;max-width:2.5rem;height:auto;margin:0 auto;fill:none;stroke:var(--art);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.gate h1:not(.sr)::before{content:none}
+body:has(.gate) .top .brand{visibility:hidden}
+body:has(.gate) main h2{text-align:center;font-size:1.05rem;color:var(--muted)}
+.daily{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(8.5rem,100%),1fr));gap:.75rem}
+main p.daily>a{display:flex;align-items:flex-end;justify-content:center;text-align:center;min-height:6rem;padding:1.4rem .5rem .8rem;border:1px solid var(--art);border-radius:50% 50% 10px 10px/55% 55% 10px 10px;background:var(--card);color:var(--fg);font-size:1.15rem;text-decoration:none}
+.homelinks{list-style:none;padding:0}
+.homelinks li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.35rem 1rem .75rem;margin:.6rem 0}
+.homelinks li>a{display:block;font-weight:700;text-decoration:none}
+.homelinks br{display:none}.homelinks small{display:block}
+/* large text on narrow phones: side space shrinks so words break less often */
+main{padding-inline:min(1rem,4vw)}
+.lines p[id]{padding-inline-start:min(1.4em,7vw);text-indent:max(-1.4em,-7vw)}
+.lines p[id].r,.lines p[id].h{padding-inline-start:0;text-indent:0}
+@media print{
+  :root:root:root{--bg:#fff;--fg:#000;--muted:#333;--accent:#000;--card:#fff;--line:#999}
+  .top,.flagband,.prefs,.strip,.pn,.pager,.crumb,.skip,footer,.chips{display:none!important}
+  body{background:#fff;color:#000;min-height:0}
+  main{max-width:none;padding:0}
+  main h1::before,.scene,.mangal{display:none!important}
+  .lines p,.orig{break-inside:avoid}
+  a{text-decoration:none}
+}

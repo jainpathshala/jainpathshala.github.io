@@ -4,34 +4,56 @@
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function put(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* ignore */ } }
   function el(tag, text) { var n = document.createElement(tag); if (text) n.textContent = text; return n; }
-  var bar = document.querySelector('.prefs');
-  if (bar) {
+  function sizes(box) {
     [['100', 'A'], ['115', 'A+'], ['130', 'A++']].forEach(function (s) {
       var b = el('button', s[1]); b.type = 'button'; b.setAttribute('data-size', s[0]);
       b.setAttribute('aria-label', 'Text size ' + s[0] + ' percent');
       b.addEventListener('click', function () { put('jainlearn:text', s[0]); size(); });
-      bar.appendChild(b);
+      box.appendChild(b);
     });
-    var sel = el('select'); sel.setAttribute('aria-label', 'Lesson language');
-    [['both', 'English + हिन्दी'], ['en', 'English'], ['hi', 'हिन्दी']].forEach(function (o) { var x = el('option', o[1]); x.value = o[0]; sel.appendChild(x); });
-    sel.value = get('jainpath:lang') || 'both';
-    sel.addEventListener('change', function () { put('jainpath:lang', sel.value); lang(); });
-    if (document.querySelector('.unit section[data-k]')) bar.appendChild(sel);
   }
-  // One "Aa" button opens the settings; on prayer pages it sits in the sticky strip
-  if (bar) {
-    var strip = document.querySelector('.strip'), top = document.querySelector('.top'), host = strip || top;
-    if (host) {
-      var open = el('button', 'Aa'); open.type = 'button'; open.className = 'aabtn';
-      open.setAttribute('aria-label', 'Reading settings'); open.setAttribute('aria-expanded', 'false');
-      bar.id = 'prefs'; open.setAttribute('aria-controls', 'prefs'); bar.hidden = true;
-      var theme = host.querySelector('.themebtn');
-      if (strip) { strip.insertBefore(open, strip.firstChild); strip.appendChild(bar); }
-      else { host.insertBefore(open, theme); host.parentNode.insertBefore(bar, host.nextSibling); }
-      open.addEventListener('click', function () { bar.hidden = !bar.hidden; open.setAttribute('aria-expanded', String(!bar.hidden)); });
-      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !bar.hidden) { open.click(); open.focus(); } });
+  function toggle(button, panel, onChange) {
+    var set = function (open) { panel.hidden = !open; button.setAttribute('aria-expanded', String(open)); if (onChange) onChange(open); };
+    button.addEventListener('click', function () { set(panel.hidden); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) { set(false); button.focus(); } });
+    set(false);
+  }
+  // Menu: the header links, reading settings and footer links behind one button. Without JavaScript the links stay visible.
+  var top = document.querySelector('.top'), nav = top && top.querySelector('nav');
+  if (nav) {
+    var brand = top.querySelector('.brand'), up = brand.getAttribute('href').replace('index.html', '');
+    var menu = el('div'); menu.className = 'menu'; menu.id = 'menu';
+    var link = function (href, text) { var a = el('a', text); a.href = up + href; return a; };
+    if (!nav.querySelector('a[href="' + up + 'index.html"]')) {
+      nav.insertBefore(link('index.html', 'Home'), nav.firstChild);
+      nav.insertBefore(link('bhaktamar-lessons.html', 'Bhaktamar lessons'), nav.children[2] || null);
     }
+    menu.appendChild(nav);
+    var set = el('div'); set.className = 'prefs'; set.setAttribute('role', 'group'); set.setAttribute('aria-label', 'Reading settings');
+    sizes(set);
+    if (document.querySelector('.unit section[data-k]')) {
+      var sel = el('select'); sel.setAttribute('aria-label', 'Lesson language');
+      [['both', 'English + हिन्दी'], ['en', 'English'], ['hi', 'हिन्दी']].forEach(function (o) { var x = el('option', o[1]); x.value = o[0]; sel.appendChild(x); });
+      sel.value = get('jainpath:lang') || 'both';
+      sel.addEventListener('change', function () { put('jainpath:lang', sel.value); lang(); });
+      set.appendChild(sel);
+    }
+    var theme = top.querySelector('.themebtn');
+    if (theme) set.appendChild(theme);
+    menu.appendChild(set);
+    var foot = el('p'); foot.className = 'menufoot';
+    [['about.html', 'About'], ['sources.html', 'Sources'], ['legal.html', 'Copyright']].forEach(function (f) { foot.appendChild(link(f[0], f[1])); });
+    menu.appendChild(foot);
+    var button = el('button', '☰ Menu'); button.type = 'button'; button.className = 'menubtn'; button.setAttribute('aria-controls', 'menu');
+    top.appendChild(button); top.appendChild(menu);
+    toggle(button, menu, function (open) { button.textContent = open ? '✕ Close' : '☰ Menu'; document.body.classList.toggle('menuopen', open); });
   }
+  var bar = document.querySelector('body > .prefs'), strip = document.querySelector('.strip');
+  if (bar && strip) {
+    sizes(bar); bar.id = 'prefs';
+    var aa = el('button', 'Aa'); aa.type = 'button'; aa.className = 'aabtn'; aa.setAttribute('aria-label', 'Reading settings'); aa.setAttribute('aria-controls', 'prefs');
+    strip.insertBefore(aa, strip.firstChild); strip.appendChild(bar); toggle(aa, bar);
+  } else if (bar) bar.hidden = true;
   function size() {
     var v = get('jainlearn:text') || '100'; root.style.fontSize = v === '100' ? '' : v + '%';
     Array.prototype.forEach.call(document.querySelectorAll('[data-size]'), function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-size') === v)); });
