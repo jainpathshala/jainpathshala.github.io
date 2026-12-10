@@ -60,8 +60,6 @@
       rep.href = '../index.html#r=report/' + sec.getAttribute('data-item') + '/' + n + '/' + encodeURIComponent(sec.getAttribute('data-title'));
       bar.hidden = false;
     };
-    sec.addEventListener('click', function (e) { var p = e.target.closest && e.target.closest('p[id^="l"]'); if (p) pick(p); });
-    sec.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target.id && /^l\d+$/.test(e.target.id)) pick(e.target); });
   }
 
   // ---- book page reading mode and position marker (this device only; keys 'jainism.rm', 'jainism.last', 'jainism.pos.<item>')
