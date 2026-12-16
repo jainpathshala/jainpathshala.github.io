@@ -28,6 +28,14 @@
       var next = dark ? 'light' : 'dark';
       root.setAttribute('data-theme', next); put('jainism.theme', next); put('jainlearn:theme', next);
     });
+    var mq = window.matchMedia && matchMedia('(prefers-color-scheme: dark)');
+    var name = function () {
+      var t = root.getAttribute('data-theme') || (mq && mq.matches ? 'dark' : 'light'), s = t === 'dark' ? 'Dark' : 'Light';
+      lb.textContent = ' Theme: ' + s; tb.setAttribute('aria-label', 'Theme: ' + s + '. Switch light and dark');
+    };
+    tb.addEventListener('click', name);
+    if (mq && mq.addEventListener) mq.addEventListener('change', name);
+    name();
     (doc.querySelector('.top') || nav).appendChild(tb);
   }
 
@@ -65,8 +73,8 @@
   // ---- book page reading mode and position marker (this device only; keys 'jainism.rm', 'jainism.last', 'jainism.pos.<item>')
   if (sec) {
     var item = sec.getAttribute('data-item'), strip = doc.querySelector('.strip');
-    var setRM = function (on) { root.classList.toggle('rm', on); put('jainism.rm', on ? 'on' : 'off'); if (rmb) { rmb.setAttribute('aria-pressed', String(on)); rmb.textContent = on ? 'Show page frame' : 'Reading mode'; } };
-    var rmb = el('button', 'Reading mode', { type: 'button', 'aria-pressed': 'false', 'class': 'rmbtn' });
+    var setRM = function (on) { root.classList.toggle('rm', on); put('jainism.rm', on ? 'on' : 'off'); if (rmb) { rmb.textContent = on ? 'Show menu' : 'Reading mode'; } };
+    var rmb = el('button', 'Reading mode', { type: 'button', 'class': 'rmbtn' });
     if (strip) strip.appendChild(rmb);
     rmb.addEventListener('click', function () { setRM(!root.classList.contains('rm')); });
     setRM(get('jainism.rm') === 'on');

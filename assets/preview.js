@@ -28,6 +28,10 @@
       nav.insertBefore(link('index.html', 'Home'), nav.firstChild);
       nav.insertBefore(link('bhaktamar-lessons.html', 'Bhaktamar lessons'), nav.children[2] || null);
     }
+    if (/\/(index\.html)?$/.test(location.pathname)) {
+      var home = nav.querySelector('a[href="' + up + 'index.html"]');
+      if (home && home.pathname.replace(/index\.html$/, '') === location.pathname.replace(/index\.html$/, '')) home.setAttribute('aria-current', 'page');
+    }
     menu.appendChild(nav);
     var set = el('div'); set.className = 'prefs'; set.setAttribute('role', 'group'); set.setAttribute('aria-label', 'Reading settings');
     sizes(set);

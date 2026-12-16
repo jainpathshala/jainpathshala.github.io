@@ -60,7 +60,7 @@ main h1:not(.sr)::before{content:"";display:block;height:2.25rem;margin-bottom:.
 body:has(.gate) .top .brand{visibility:hidden}
 body:has(.gate) main h2{text-align:center;font-size:1.05rem;color:var(--muted)}
 .daily{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(8.5rem,100%),1fr));gap:.75rem}
-main p.daily>a{display:flex;align-items:flex-end;justify-content:center;text-align:center;min-height:6rem;padding:1.4rem .5rem .8rem;border:1px solid var(--art);border-radius:50% 50% 10px 10px/55% 55% 10px 10px;background:var(--card);color:var(--fg);font-size:1.15rem;text-decoration:none}
+main p.daily>a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:4.25rem;padding:.9rem .5rem .5rem;border:1px solid var(--art);border-radius:50% 50% 8px 8px/45% 45% 8px 8px;background:var(--card);color:var(--fg);font-size:1.15rem;text-decoration:none}
 .homelinks{list-style:none;padding:0}
 .homelinks li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.35rem 1rem .75rem;margin:.6rem 0}
 .homelinks li>a{display:block;font-weight:700;text-decoration:none}
@@ -78,3 +78,5 @@ main{padding-inline:min(1rem,4vw)}
   .lines p,.orig{break-inside:avoid}
   a{text-decoration:none}
 }
+main p.daily>a{transition:transform 100ms ease-out}main p.daily>a:active{transform:scale(.97)}
+@media (prefers-reduced-motion:reduce){main p.daily>a:active{transform:none}}
