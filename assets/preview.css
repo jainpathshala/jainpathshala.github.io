@@ -80,3 +80,5 @@ main{padding-inline:min(1rem,4vw)}
 }
 main p.daily>a{transition:transform 100ms ease-out}main p.daily>a:active{transform:scale(.97)}
 @media (prefers-reduced-motion:reduce){main p.daily>a:active{transform:none}}
+/* verse lines with one comma: two half-lines, second one indented */
+.lines p[id]:has(.hf){padding-inline-start:0;text-indent:0}.lines p[id]:has(.hf):not(.end){margin-bottom:.25rem}.lines p[id] .hf{display:block}.lines p[id] .hf+.hf{padding-inline-start:1.25em}
