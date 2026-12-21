@@ -12907,6 +12907,7 @@
   "state": "pending"
  },
  {
+  "differs": true,
   "text": "The sources differ on how much he knew. The Nandi Sangha Prakrit pattavali says he knew the whole of the Acharanga; the Dhavala says he knew the angas and purvas in part.",
   "lang": "en",
   "source": "shatkhandagama-pustak-01",

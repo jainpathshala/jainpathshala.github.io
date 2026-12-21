@@ -4,12 +4,11 @@
   h.classList.add('js');
   function get(k, dflt) { try { return localStorage.getItem('jp:' + k) || dflt; } catch (e) { return dflt; } }
   function set(k, v) { try { localStorage.setItem('jp:' + k, v); } catch (e) {} }
-  var view = get('view', 'digambar'), ui = get('ui', 'en');
+  var view = get('view', 'digambar'); if (view !== 'shvetambar') view = 'digambar', ui = get('ui', 'en');
   function apply() {
     h.setAttribute('data-view', view); h.setAttribute('data-ui', ui); h.lang = ui === 'hi' ? 'hi' : 'en';
     [].forEach.call(d.querySelectorAll('.seg button'), function (b) { b.setAttribute('aria-pressed', String(b.dataset.view === view)); });
     [].forEach.call(d.querySelectorAll('[data-showing]'), function (el) { el.hidden = el.dataset.showing !== view; });
-    [].forEach.call(d.querySelectorAll('.panels'), function (p) { p.classList.toggle('both', view === 'both'); });
   }
   d.addEventListener('click', function (ev) {
     var t = ev.target.closest('button,a'); if (!t) return;
