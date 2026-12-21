@@ -12234,6 +12234,19 @@
   "state": "pending"
  },
  {
+  "text": "Twenty Tirthankaras attained nirvana at Sammed Shikhar: Ajitanatha, Sambhavanatha, Abhinandananatha, Sumatinatha, Padmaprabha, Suparshvanatha, Chandraprabha, Suvidhinatha (Pushpadanta), Shitalanatha, Shreyansanatha, Vimalanatha, Anantanatha, Dharmanatha, Shantinatha, Kunthunatha, Aranatha, Mallinatha, Munisuvratanatha, Naminatha, Parshvanatha. The Hindi name is printed as सम्मेद.",
+  "lang": "en",
+  "source": "jainkosh-tirthankar",
+  "locator": "JainKosh, तीर्थंकर page (Digambar), table 8; it cites Tiloyapannatti ch.4, Mahapurana, Harivamsapurana, Trilokasara (per-field references still to be mapped)",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "traditional",
+  "label": "",
+  "note": "Merged from the earlier Shikharji sample page. Names taken from the Tirthankara data file.",
+  "id": "pl-sammed-shikhar.c",
+  "state": "pending"
+ },
+ {
   "text": "The book says Girnar (Urjayant) is a siddha kshetra (nirvana site): Nemi Natha, the 22nd Tirthankara, had three of his five kalyanakas there, his initiation, his omniscience and his nirvana. It adds that Virasena's Dhavala names Urjayant, Champa and Pava as kshetra-mangala, places that bring auspiciousness.",
   "lang": "en",
   "source": "bharat-ke-digambar-jain-tirth",
@@ -12985,30 +12998,6 @@
   "label": "the word yuga",
   "note": "Plain-English summary of JainKosh's compilation, which cites the primary texts named in the locator; primary text not yet read. Numbers in koḍākoḍī sāgaropama (KKS) and palya are in the texts' own units.",
   "id": "tc.yuga_word",
-  "state": "pending"
- },
- {
-  "id": "shikharji.name_hi",
-  "text": "सम्मेद",
-  "lang": "hi",
-  "label": "Name as printed",
-  "source": "jainkosh-tirthankar",
-  "locator": "JainKosh, तीर्थंकर page (Digambar), table 8; it cites Tiloyapannatti ch.4, Mahapurana, Harivamsapurana, Trilokasara (per-field references still to be mapped)",
-  "basis": "direct",
-  "tradition": "digambar",
-  "register": "traditional",
-  "state": "pending"
- },
- {
-  "id": "shikharji.nirvana_of",
-  "text": "20 (Ajitanatha, Sambhavanatha, Abhinandananatha, Sumatinatha, Padmaprabha, Suparshvanatha, Chandraprabha, Suvidhinatha (Pushpadanta), Shitalanatha, Shreyansanatha, Vimalanatha, Anantanatha, Dharmanatha, Shantinatha, Kunthunatha, Aranatha, Mallinatha, Munisuvratanatha, Naminatha, Parshvanatha)",
-  "lang": "en",
-  "label": "Tirthankaras who attained nirvana here",
-  "source": "jainkosh-tirthankar",
-  "locator": "JainKosh, तीर्थंकर page (Digambar), table 8; it cites Tiloyapannatti ch.4, Mahapurana, Harivamsapurana, Trilokasara (per-field references still to be mapped)",
-  "basis": "summarised",
-  "tradition": "digambar",
-  "register": "traditional",
   "state": "pending"
  }
 ]

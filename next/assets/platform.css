@@ -85,3 +85,6 @@ details.recall{border-radius:var(--r)}details.recall summary{display:block}
 ol.steps{list-style:none;padding:0;margin:.25rem 0 1rem;counter-reset:st}ol.steps li{counter-increment:st}
 ol.steps .row-link::before{content:counter(st);min-width:1.75rem;height:1.75rem;border-radius:50%;background:var(--tint);color:var(--accent);display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:.875rem}
 .start h2{margin-top:.75rem}.start .btn{margin-right:.5rem;margin-bottom:.5rem}
+
+a.xr{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+a.xr:hover,a.xr:focus-visible{text-decoration-thickness:2px}
