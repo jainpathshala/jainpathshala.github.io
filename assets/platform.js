@@ -12,12 +12,22 @@
     [].forEach.call(d.querySelectorAll('[data-showing]'), function (el) { el.hidden = el.dataset.showing !== view; });
   }
   d.addEventListener('click', function (ev) {
+    [].forEach.call(d.querySelectorAll('.tip.open'), function (o) { if (!o.contains(ev.target)) o.classList.remove('open'); });
     var t = ev.target.closest('button,a'); if (!t) return;
+    if (t.classList.contains('info')) { t.parentNode.classList.toggle('open'); return; }
+    if (t.dataset.yt) {
+      var f = d.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(t.dataset.yt) + '?autoplay=1&rel=0&modestbranding=1&playsinline=1&iv_load_policy=3&cc_load_policy=0';
+      f.title = t.textContent.trim(); f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
+      f.referrerPolicy = 'strict-origin-when-cross-origin'; f.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-presentation');
+      var box = t.parentNode; box.replaceChild(f, t); f.focus(); return;
+    }
     if (t.dataset.view) { view = t.dataset.view; set('view', view); apply(); }
     else if (t.classList.contains('ui-lang')) { ui = ui === 'hi' ? 'en' : 'hi'; set('ui', ui); apply(); }
     else if (t.dataset.open) { var dlg = d.getElementById(t.dataset.open); if (dlg && dlg.showModal) dlg.showModal(); }
     else if (t.classList.contains('close')) { var p = t.closest('dialog'); if (p) p.close(); }
   });
+  d.addEventListener('keydown', function (ev) { if (ev.key === 'Escape') [].forEach.call(d.querySelectorAll('.tip.open'), function (o) { o.classList.remove('open'); }); });
   [].forEach.call(d.querySelectorAll('dialog'), function (dlg) {
     dlg.addEventListener('click', function (ev) { if (ev.target === dlg) dlg.close(); });
   });

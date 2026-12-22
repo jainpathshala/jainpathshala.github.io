@@ -1,14 +1,19 @@
 /* Sing along list (scripts/sing_along.py). Self-hosted, no inline style. */
 .singalong{margin:1.5rem 0 1rem}
 .singalong h2{font-size:1.25rem;margin:0 0 .5rem}
-.sa-note{font-size:.9375rem;line-height:1.5;margin:0 0 .75rem;color:#5A4A2C}
 .sa-list{list-style:none;margin:0;padding:0}
-.singalong .sa-row{display:flex;flex-direction:column;gap:.125rem;min-height:44px;padding:.625rem .25rem;border-bottom:1px solid #C9B98E;text-decoration:none;color:#2B2113}
-@media (hover:hover) and (pointer:fine){.singalong .sa-row:hover{background:#E8D9AE}}
-.sa-row:focus-visible{background:#E8D9AE}
-.sa-row:focus-visible{outline:2px solid #7A3E12;outline-offset:2px}
-.singalong .sa-title{display:block;font-size:1rem;font-weight:700;line-height:1.35}
-.singalong .sa-trad{display:block;font-size:.875rem;font-weight:700;color:#7A3E12}
-.singalong .sa-meta{display:block;font-size:.9375rem;line-height:1.4;color:#5A4A2C}
-.singalong .sa-go{display:block;font-size:.875rem;color:#7A3E12;text-decoration:underline}
 html[data-ui=en] .singalong [data-ui-only=hi],html[data-ui=hi] .singalong [data-ui-only=en]{display:none}
+
+.sa-list{list-style:none;margin:0;padding:0}
+.sa-item{margin:0 0 1.25rem;max-width:40rem}
+.sa-frame{position:relative;aspect-ratio:16/9;width:100%;background:var(--tint,#E8D9AE);border:1px solid var(--line,#C9B98E);border-radius:var(--r,8px);overflow:hidden}
+.sa-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.sa-play{position:absolute;inset:0;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.75rem;background:none;border:0;border-radius:0;padding:1rem;color:var(--label,#2B2113);font:inherit;font-weight:600;font-size:1rem;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.sa-tri{width:3.5rem;height:3.5rem;border-radius:50%;background:var(--accent,#7A3E12);position:relative}
+.sa-tri::after{content:"";position:absolute;left:1.4rem;top:1rem;border-style:solid;border-width:.75rem 0 .75rem 1.2rem;border-color:transparent transparent transparent #fff}
+.sa-play:focus-visible{outline:3px solid var(--accent,#7A3E12);outline-offset:-3px}
+.sa-alt{margin:.25rem 0 0;font-size:.875rem;color:var(--label-2,#5A4A2C)}
+.sa-alt a{display:inline-flex;align-items:center;min-height:44px;color:var(--accent,#7A3E12)}
+.sa-trad{font-size:.875rem;font-weight:700;color:var(--accent,#7A3E12)}
+@media (prefers-reduced-motion:no-preference){.sa-tri{transition:transform .15s ease-out}.sa-play:active .sa-tri{transform:scale(.97)}}
+.singalong .sa-frame>button.sa-play,.lg .singalong button.sa-play{background:transparent;border:0;border-radius:0;box-shadow:none;min-height:0}

@@ -160,3 +160,15 @@ ol.steps li{padding:0;border-bottom:0}ol.steps .row-link{flex:1}
 .ui-lang,.tl [lang=hi],.steps [lang=hi]{line-height:1.7}
 .hero .credit a{padding:.75rem 0}
 .age[lang=hi]{line-height:1.7}
+
+.sr{position:absolute;left:0;top:0;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+*:has(>.tip){position:relative}
+.tip{display:inline-block;vertical-align:middle;margin-inline-start:.25rem;font-size:1rem;font-weight:400;letter-spacing:0;text-transform:none}
+.info{display:inline-flex;align-items:center;justify-content:center;width:2.75rem;height:2.75rem;margin:-.75rem 0 -.75rem -.5rem;padding:0;background:none;border:0;color:var(--accent);font:inherit;cursor:help;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.info>span[aria-hidden]{display:inline-flex;align-items:center;justify-content:center;width:1.25rem;height:1.25rem;border:1.5px solid currentColor;border-radius:50%;font-family:system-ui,-apple-system,"Segoe UI","Noto Sans Devanagari","Kohinoor Devanagari",sans-serif;font-size:.875rem;font-weight:700;line-height:1}
+.tipbox{display:none;position:absolute;z-index:20;left:0;right:0;top:100%;max-width:22rem;margin-top:.25rem;padding:.75rem 1rem;background:var(--bg);color:var(--label);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 2px 8px rgba(0,0,0,.12);font-family:system-ui,-apple-system,"Segoe UI","Noto Sans Devanagari","Kohinoor Devanagari",sans-serif;font-size:.9375rem;font-weight:400;line-height:1.5;text-align:start;text-shadow:none}
+.tipbox::before{content:"";position:absolute;left:0;right:0;top:-.5rem;height:.5rem}
+.tip:focus-within .tipbox,.tip.open .tipbox{display:block}
+@media (hover:hover) and (pointer:fine){.tip:hover .tipbox{display:block}}
+.rights .tip{margin-inline-start:.5rem}
+.info,.lg .info,.lg button.info{background:none;border:0;border-radius:0;box-shadow:none;min-height:2.75rem;min-width:2.75rem;color:var(--accent)}
