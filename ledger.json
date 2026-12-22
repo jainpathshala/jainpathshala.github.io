@@ -8332,6 +8332,19 @@
  },
  {
   "id": "l-namokar.learn_more.1",
+  "text": "The Arhat (Arihant) and the Siddha, together with the Acharya, Upadhyaya and Sadhu who walk the path to liberation: these are the five Parameshthis.",
+  "lang": "en",
+  "label": "Namokar Mantra: Learn more",
+  "source": "jainkosh-panch-parmeshthi",
+  "locator": "pages परमेष्ठी, अर्हंत, आचार्य, उपाध्याय, साधु",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-namokar.learn_more.2",
   "text": "अर्हंत, सिद्ध: उस परमात्मा की दो अवस्थाएँ हैं - एक शरीर सहित जीवन्मुक्त अवस्था, और दूसरी शरीर रहित देह मुक्त अवस्था। पहली अवस्था को यहाँ अर्हंत और दूसरी अवस्था को सिद्ध कहा जाता है।",
   "lang": "hi",
   "label": "Namokar Mantra: Learn more",
@@ -8343,7 +8356,20 @@
   "state": "pending"
  },
  {
-  "id": "l-namokar.learn_more.2",
+  "id": "l-namokar.learn_more.3",
+  "text": "Arihant and Siddha: the supreme soul has two states, one liberated while living, with a body, and the other liberated without a body. The first is called Arihant here and the second Siddha.",
+  "lang": "en",
+  "label": "Namokar Mantra: Learn more",
+  "source": "jainkosh-panch-parmeshthi",
+  "locator": "pages परमेष्ठी, अर्हंत, आचार्य, उपाध्याय, साधु",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-namokar.learn_more.4",
   "text": "आचार्य: मुनियों के दीक्षागुरु और उपदेश दाता स्वयं आचरणशील होते हुए अन्य मुनियों को आचार पालन कराने वाले मुनि ।",
   "lang": "hi",
   "label": "Namokar Mantra: Learn more",
@@ -8355,7 +8381,20 @@
   "state": "pending"
  },
  {
-  "id": "l-namokar.learn_more.3",
+  "id": "l-namokar.learn_more.5",
+  "text": "Acharya: the monk who is the initiating teacher and preacher of monks and, being disciplined in conduct himself, has other monks keep the rules of conduct.",
+  "lang": "en",
+  "label": "Namokar Mantra: Learn more",
+  "source": "jainkosh-panch-parmeshthi",
+  "locator": "pages परमेष्ठी, अर्हंत, आचार्य, उपाध्याय, साधु",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-namokar.learn_more.6",
   "text": "उपाध्याय: ये निज और पर के ज्ञाता तथा अनुगामी जनों के उपदेशक होते हैं ।",
   "lang": "hi",
   "label": "Namokar Mantra: Learn more",
@@ -8367,7 +8406,20 @@
   "state": "pending"
  },
  {
-  "id": "l-namokar.learn_more.4",
+  "id": "l-namokar.learn_more.7",
+  "text": "Upadhyaya: they know the self and the other, and teach their followers.",
+  "lang": "en",
+  "label": "Namokar Mantra: Learn more",
+  "source": "jainkosh-panch-parmeshthi",
+  "locator": "pages परमेष्ठी, अर्हंत, आचार्य, उपाध्याय, साधु",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-namokar.learn_more.8",
   "text": "साधु: ये मोक्षमार्ग (रत्नत्रय) को सिद्ध करने में सदा दत्तचित्त रहते हैं ।",
   "lang": "hi",
   "label": "Namokar Mantra: Learn more",
@@ -8376,6 +8428,19 @@
   "basis": "direct",
   "tradition": "digambar",
   "register": "commentarial",
+  "state": "pending"
+ },
+ {
+  "id": "l-namokar.learn_more.9",
+  "text": "Sadhu: they are always intent on accomplishing the path to liberation (the three jewels).",
+  "lang": "en",
+  "label": "Namokar Mantra: Learn more",
+  "source": "jainkosh-panch-parmeshthi",
+  "locator": "pages परमेष्ठी, अर्हंत, आचार्य, उपाध्याय, साधु",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -8388,6 +8453,19 @@
   "basis": "direct",
   "tradition": "digambar",
   "register": "commentarial",
+  "state": "pending"
+ },
+ {
+  "id": "l-namokar.daily_life.1",
+  "text": "Remembering their names fills the mind with purity and brings purity of inner states.",
+  "lang": "en",
+  "label": "Namokar Mantra: In daily life",
+  "source": "jainkosh-panch-parmeshthi",
+  "locator": "pages परमेष्ठी, अर्हंत, आचार्य, उपाध्याय, साधु",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -8554,6 +8632,18 @@
   "state": "pending"
  },
  {
+  "id": "l-dev-darshan.meaning.1",
+  "text": "अच्छा तो शान्ति से इस प्रकार चित्त एकाग्र करके भगवान् का दर्शन करना चाहिए।",
+  "lang": "hi",
+  "label": "Dev Darshan: Meaning",
+  "source": "balbodh-pathmala-1",
+  "locator": "lesson 4",
+  "basis": "direct",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "state": "pending"
+ },
+ {
   "id": "l-dev-darshan.idea.0",
   "text": "नि:सहि का अर्थ है सर्व सांसारिक कार्यों का निषेध।",
   "lang": "hi",
@@ -8704,6 +8794,18 @@
   "state": "pending"
  },
  {
+  "id": "l-daily-routine.meaning.1",
+  "text": "हमें प्रत्येक काम समय पर करना चाहिए।",
+  "lang": "hi",
+  "label": "Daily Time-Table: Meaning",
+  "source": "balbodh-pathmala-1",
+  "locator": "lesson 6",
+  "basis": "direct",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "state": "pending"
+ },
+ {
   "id": "l-daily-routine.idea.0",
   "text": "जिस प्रकार स्नान, मंजन आदि द्वारा हमारी देह साफ हो जाती है, उसी प्रकार आत्मा और परमात्मा के चिंतन से हमारा मन (आत्मा ) पवित्र होता है।",
   "lang": "hi",
@@ -8713,6 +8815,19 @@
   "basis": "direct",
   "tradition": "digambar",
   "register": "commentarial",
+  "state": "pending"
+ },
+ {
+  "id": "l-daily-routine.idea.1",
+  "text": "Just as bathing and brushing the teeth clean our body, so contemplating the soul and the supreme soul purifies our mind (soul).",
+  "lang": "en",
+  "label": "Daily Time-Table: The idea",
+  "source": "balbodh-pathmala-1",
+  "locator": "lesson 6",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -8726,6 +8841,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-daily-routine.daily_life.1",
+  "text": "सूर्योदय से पहले उठें, नौ बार णमोकार मंत्र पढ़ें और आत्मा का चिंतन करें। मुँह-हाथ धोएँ, स्नान करें, स्वच्छ वस्त्र पहनें और दर्शन के लिए जाएँ, फिर भोजन और अध्ययन करें। दोपहर का भोजन दस-ग्यारह बजे के आसपास करें, शाम का भोजन सूर्यास्त से पहले कर लें, रात को कभी न खाएँ, आठ-नौ बजे तक पढ़ें और सोने से पहले आत्मा को याद करें।",
+  "lang": "hi",
+  "label": "Daily Time-Table: In daily life",
+  "source": "balbodh-pathmala-1",
+  "locator": "lesson 6",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -8792,6 +8920,19 @@
   "state": "pending"
  },
  {
+  "id": "l-adinath.daily_life.1",
+  "text": "मुनि बनने के एक वर्ष बाद उन्हें राजा श्रेयांस से पहला आहार, गन्ने का रस, मिला। उस दिन को अक्षय तृतीया के रूप में मनाया जाता है। भक्तामर स्तोत्र, जिसे बहुत से लोग प्रतिदिन पढ़ते हैं, उन्हीं की स्तुति है।",
+  "lang": "hi",
+  "label": "Bhagwan Adinath: In daily life",
+  "source": "balbodh-pathmala-1",
+  "locator": "lesson 7",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
   "id": "l-my-abode.meaning.0",
   "text": "The poem says: I am the pure soul and my work is only to know. My true home is liberation, where there is complete rest, with no hunger, thirst or illness.",
   "lang": "en",
@@ -8802,6 +8943,18 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-my-abode.meaning.1",
+  "text": "शुद्धातम है मेरा नाम, मात्र जानना मेरा काम ।",
+  "lang": "hi",
+  "label": "My Abode (My Home): Meaning",
+  "source": "balbodh-pathmala-1",
+  "locator": "lesson 8",
+  "basis": "direct",
+  "tradition": "digambar",
+  "register": "commentarial",
   "state": "pending"
  },
  {
@@ -8818,6 +8971,19 @@
   "state": "pending"
  },
  {
+  "id": "l-my-abode.idea.1",
+  "text": "हमारा सच्चा घर कोई भवन नहीं, आत्मा की मुक्ति है।",
+  "lang": "hi",
+  "label": "My Abode (My Home): The idea",
+  "source": "balbodh-pathmala-1",
+  "locator": "lesson 8",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
   "id": "l-my-abode.daily_life.0",
   "text": "To reach it: learn to tell self from other, meditate on your own soul, and give up attachment and aversion.",
   "lang": "en",
@@ -8828,6 +8994,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-my-abode.daily_life.1",
+  "text": "वहाँ पहुँचने के लिए स्व और पर में भेद करना सीखें, अपनी आत्मा का ध्यान करें और राग-द्वेष छोड़ें।",
+  "lang": "hi",
+  "label": "My Abode (My Home): In daily life",
+  "source": "balbodh-pathmala-1",
+  "locator": "lesson 8",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -8895,6 +9074,19 @@
  },
  {
   "id": "l-bb2-dev-stuti.learn_more.1",
+  "text": "स्तुति का सार व्यक्तिगत आचरण से आगे जाता है: धर्म या समाज के नाम पर चल रही हानिकारक रूढ़ियों को दूर करें, अच्छी रीतियाँ बनाएँ और आपस में प्रेम रखें।",
+  "lang": "hi",
+  "label": "Prayer to the true Dev: Learn more",
+  "source": "balbodh-pathmala-2",
+  "locator": "lesson 1",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb2-dev-stuti.learn_more.2",
   "text": "All eight kinds of karma are occasions of suffering, and no karma, good or bad, is a cause of happiness; so the devotee works to end them. In the end the devotee asks for nothing except that the soul become pure and that religious knowledge keep growing along with worldly learning.",
   "lang": "en",
   "label": "Prayer to the true Dev: Learn more",
@@ -8904,6 +9096,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb2-dev-stuti.learn_more.3",
+  "text": "आठों प्रकार के कर्म दुःख के कारण हैं और कोई भी कर्म, शुभ हो या अशुभ, सुख का कारण नहीं है; इसलिए भक्त उन्हें समाप्त करने का प्रयत्न करता है। अंत में भक्त कुछ नहीं माँगता, केवल यह कि आत्मा शुद्ध हो और लौकिक विद्या के साथ धार्मिक ज्ञान भी बढ़ता रहे।",
+  "lang": "hi",
+  "label": "Prayer to the true Dev: Learn more",
+  "source": "balbodh-pathmala-2",
+  "locator": "lesson 1",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -8917,6 +9122,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb2-dev-stuti.daily_life.1",
+  "text": "यह स्तुति प्राणियों पर दया करने, झूठ न बोलने और चोरी न करने, ब्रह्मचर्य रखने, लोभ की जगह संतोष रखने, सुख-दुःख में स्थिर रहने और न्याय के मार्ग को कभी न छोड़ने की प्रेरणा देती है।",
+  "lang": "hi",
+  "label": "Prayer to the true Dev: In daily life",
+  "source": "balbodh-pathmala-2",
+  "locator": "lesson 1",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -8996,6 +9214,19 @@
  },
  {
   "id": "l-bb2-paap.learn_more.1",
+  "text": "हर पाप का एक भीतरी पक्ष होता है। दूसरे की वस्तु लेने की इच्छा भी चोरी है, और परिग्रह केवल धन या मकान जोड़ना नहीं, उन्हें जोड़ने की इच्छा, उनमें आसक्ति और उन्हें अपना मानना भी है।",
+  "lang": "hi",
+  "label": "Sin (Paap): Learn more",
+  "source": "balbodh-pathmala-2",
+  "locator": "lesson 2",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb2-paap.learn_more.2",
   "text": "Wrong belief and the passions are themselves counted as possessions, and passions are also violence. They are the root of all sins, so giving up sin starts with giving them up; giving up wrong belief means understanding one's own soul correctly.",
   "lang": "en",
   "label": "Sin (Paap): Learn more",
@@ -9005,6 +9236,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb2-paap.learn_more.3",
+  "text": "मिथ्यात्व और कषाय भी परिग्रह गिने जाते हैं, और कषाय हिंसा भी हैं। वे सब पापों की जड़ हैं, इसलिए पाप का त्याग उन्हीं के त्याग से शुरू होता है; मिथ्यात्व का त्याग अपनी आत्मा को सही रूप में समझना है।",
+  "lang": "hi",
+  "label": "Sin (Paap): Learn more",
+  "source": "balbodh-pathmala-2",
+  "locator": "lesson 2",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -9109,6 +9353,19 @@
  },
  {
   "id": "l-bb2-kashay.learn_more.1",
+  "text": "कषाय राग और द्वेष का ही दूसरा नाम है: किसी वस्तु को अच्छा मानकर चाहना राग है और बुरा मानकर हटाना चाहना द्वेष है। इन्हें विभाव कहते हैं, यानी आत्मा के आनंद-स्वभाव के विपरीत अवस्थाएँ।",
+  "lang": "hi",
+  "label": "Passions (Kashay): Learn more",
+  "source": "balbodh-pathmala-2",
+  "locator": "lesson 3",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb2-kashay.learn_more.2",
   "text": "Anger arises mainly when we think someone has harmed us; pride when we think worldly things are ours, though money and body do not last. Deceit is thinking one thing, saying another and doing a third. Greed, the constant wish to get what one sees, is called the father of sin.",
   "lang": "en",
   "label": "Passions (Kashay): Learn more",
@@ -9118,6 +9375,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb2-kashay.learn_more.3",
+  "text": "क्रोध मुख्य रूप से तब उत्पन्न होता है जब हम मानते हैं कि किसी ने हमारा अहित किया; मान तब, जब हम संसार की वस्तुओं को अपनी मानते हैं, जबकि धन और शरीर स्थायी नहीं हैं। माया है मन में कुछ, वचन में कुछ और कार्य में कुछ और। लोभ, यानी जो दिखे उसे पाने की निरंतर इच्छा, पाप का बाप कहा जाता है।",
+  "lang": "hi",
+  "label": "Passions (Kashay): Learn more",
+  "source": "balbodh-pathmala-2",
+  "locator": "lesson 3",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -9159,6 +9429,18 @@
   "state": "pending"
  },
  {
+  "id": "l-bb2-sadachar.meaning.1",
+  "text": "इसलिये हमें क्रोध, मान, लोभ एवं हठ नहीं करना चाहिये।",
+  "lang": "hi",
+  "label": "Good conduct: Meaning",
+  "source": "balbodh-pathmala-2",
+  "locator": "lesson 4",
+  "basis": "direct",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "state": "pending"
+ },
+ {
   "id": "l-bb2-sadachar.idea.0",
   "text": "वास्तव में रात्रि भोजन में गृद्धता अधिक होने से राग की तीव्रता रहती है, अत: वह आत्म-साधना में भी बाधक है।",
   "lang": "hi",
@@ -9194,6 +9476,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb2-sadachar.learn_more.1",
+  "text": "बच्चों की सभा से यह भी सीख मिलती है कि सभा में कैसे व्यवहार करें: चुपचाप सुनें, बीच में न बोलें, और कोई आवश्यक बात हो तो सभापति की अनुमति से ही कहें।",
+  "lang": "hi",
+  "label": "Good conduct: Learn more",
+  "source": "balbodh-pathmala-2",
+  "locator": "lesson 4",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -9286,6 +9581,19 @@
  },
  {
   "id": "l-bb2-gatiyan.learn_more.1",
+  "text": "तिर्यंच में पृथ्वी, जल, अग्नि, वायु और वनस्पति के जीव तथा कीड़े, पक्षी और पशु सब आते हैं। नरक को पृथ्वी के नीचे सात लोकों के रूप में बताया गया है, जहाँ अत्यंत गर्मी-सर्दी, भूख-प्यास और आपसी लड़ाई है। स्वर्ग वह है जहाँ पुण्य का फल मुख्यतः भोगों के रूप में भोगा जाता है, फिर भी वह संसार का और उसके दुःख का ही भाग है; मनुष्य जन्म भी लक्ष्य नहीं है, यद्यपि मोक्ष उसी से मिलता है।",
+  "lang": "hi",
+  "label": "The four states of existence (Gati): Learn more",
+  "source": "balbodh-pathmala-2",
+  "locator": "lesson 5",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb2-gatiyan.learn_more.2",
   "text": "The lesson gives, as causes of birth among the gods, restraint joined with some auspicious attachment, mild passions with partial lack of restraint, and austerities done without right knowledge. All these auspicious and inauspicious feelings keep the soul wandering; only freedom from attachment, gained by relying on the knowing soul, ends it.",
   "lang": "en",
   "label": "The four states of existence (Gati): Learn more",
@@ -9295,6 +9603,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb2-gatiyan.learn_more.3",
+  "text": "पाठ देवों में जन्म के कारण बताता है: कुछ शुभ राग सहित संयम, मंद कषाय के साथ आंशिक असंयम, और सम्यग्ज्ञान के बिना किया गया तप। ये सभी शुभ-अशुभ भाव आत्मा को भटकाते रहते हैं; ज्ञायक आत्मा का आश्रय लेकर प्राप्त वीतरागता ही इसे समाप्त करती है।",
+  "lang": "hi",
+  "label": "The four states of existence (Gati): Learn more",
+  "source": "balbodh-pathmala-2",
+  "locator": "lesson 5",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -9308,6 +9629,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb2-gatiyan.daily_life.1",
+  "text": "यह पाठ आचरण को अगले जन्म से जोड़ता है: भारी आरंभ और संग्रह नरक की ओर ले जाते हैं, माया तिर्यंच जन्म की ओर, और अल्प परिग्रह तथा सरल स्वभाव मनुष्य जन्म की ओर।",
+  "lang": "hi",
+  "label": "The four states of existence (Gati): In daily life",
+  "source": "balbodh-pathmala-2",
+  "locator": "lesson 5",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -9387,6 +9721,19 @@
  },
  {
   "id": "l-bb2-dravya.learn_more.1",
+  "text": "धर्म द्रव्य चलते हुए जीवों और पुद्गलों की गति में सहायक है, जैसे मछली के लिए जल; अधर्म द्रव्य ठहरने वालों की स्थिति में सहायक है, जैसे यात्री के लिए वृक्ष की छाया। दोनों किसी को चलाते या रोकते नहीं। आकाश सब द्रव्यों को स्थान देता है और काल उनके परिवर्तन का सहायक कारण है।",
+  "lang": "hi",
+  "label": "Substances (Dravya): Learn more",
+  "source": "balbodh-pathmala-2",
+  "locator": "lesson 6",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb2-dravya.learn_more.2",
   "text": "Motion, rest and space are one each; time substances are innumerable; souls are infinite; and matter is infinitely more than souls. All but the soul are non-living, and all but matter are without colour, taste, smell and touch, so the senses can know only matter, not the soul.",
   "lang": "en",
   "label": "Substances (Dravya): Learn more",
@@ -9396,6 +9743,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb2-dravya.learn_more.3",
+  "text": "धर्म, अधर्म और आकाश एक-एक हैं; काल द्रव्य असंख्यात हैं; जीव अनंत हैं और पुद्गल जीवों से भी अनंत गुणे हैं। जीव को छोड़कर सब अजीव हैं और पुद्गल को छोड़कर सब रूप, रस, गंध और स्पर्श से रहित हैं, इसलिए इंद्रियाँ केवल पुद्गल को जान सकती हैं, आत्मा को नहीं।",
+  "lang": "hi",
+  "label": "Substances (Dravya): Learn more",
+  "source": "balbodh-pathmala-2",
+  "locator": "lesson 6",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -9434,6 +9794,18 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb2-mahavir.meaning.1",
+  "text": "जन्म तो आज से करीब २५८० वर्ष पहिले चैत्र शुक्ला १३ के दिन बालक वर्धमान का हुआ था।",
+  "lang": "hi",
+  "label": "Bhagwan Mahavir: Meaning",
+  "source": "balbodh-pathmala-2",
+  "locator": "lesson 7",
+  "basis": "direct",
+  "tradition": "digambar",
+  "register": "commentarial",
   "state": "pending"
  },
  {
@@ -9476,6 +9848,19 @@
  },
  {
   "id": "l-bb2-mahavir.learn_more.1",
+  "text": "पाठ नामों का अर्थ बताता है: बचपन में वे निर्भय थे इसलिए वीर और अतिवीर कहलाए; पूर्ण ज्ञान के विकास से सन्मति और राग-द्वेष को जीतने से महावीर। उनका जन्म इसलिए मनाया जाता है कि वह उनका अंतिम जन्म था: उसमें उन्होंने जन्म-मरण का अंत किया।",
+  "lang": "hi",
+  "label": "Bhagwan Mahavir: Learn more",
+  "source": "balbodh-pathmala-2",
+  "locator": "lesson 7",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb2-mahavir.learn_more.2",
   "text": "Among his teachings: God neither makes nor destroys anything but only knows; hurting, lying and stealing are wrong even as intentions; live with restraint, away from anger and pride; avoid deceit; the greedy person stays unhappy. On Diwali, the day of his liberation, his chief disciple Indrabhuti Gautam attained complete knowledge.",
   "lang": "en",
   "label": "Bhagwan Mahavir: Learn more",
@@ -9485,6 +9870,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb2-mahavir.learn_more.3",
+  "text": "उनकी शिक्षाओं में: भगवान किसी को बनाते या मिटाते नहीं, केवल जानते हैं; हिंसा, झूठ और चोरी का विचार भी बुरा है; संयम से रहें, क्रोध और मान से दूर रहें; माया से बचें; लोभी सदा दुखी रहता है। उनके निर्वाण के दिन दीपावली पर उनके प्रमुख शिष्य इंद्रभूति गौतम को केवलज्ञान प्राप्त हुआ।",
+  "lang": "hi",
+  "label": "Bhagwan Mahavir: Learn more",
+  "source": "balbodh-pathmala-2",
+  "locator": "lesson 7",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -9538,6 +9936,18 @@
   "state": "pending"
  },
  {
+  "id": "l-bb2-jinvani-stuti.meaning.1",
+  "text": "मिथ्यातम नाशवे को, ज्ञानके प्रकाशवे को।\nआपा पर भासवे को, भानु सी बखानी है।।",
+  "lang": "hi",
+  "label": "Prayer to the Jinvani: Meaning",
+  "source": "balbodh-pathmala-2",
+  "locator": "lesson 8",
+  "basis": "direct",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "state": "pending"
+ },
+ {
   "id": "l-bb2-jinvani-stuti.idea.0",
   "text": "एकमात्र जिनवाणी ही संसार से पार उतारने में समर्थ है एवं सच्चे सुख को पाने का रास्ता बताने वाली है।",
   "lang": "hi",
@@ -9576,6 +9986,19 @@
   "state": "pending"
  },
  {
+  "id": "l-bb2-jinvani-stuti.learn_more.1",
+  "text": "पुस्तक के अनुसार स्तुति का भाव: जिनवाणी छह द्रव्यों, कर्म के बंध की प्रक्रिया और स्व-पर के सच्चे भेद का ज्ञान कराती है। वह आत्मा के अनुभव का मार्ग और ऐसी जीवन-पद्धति दिखाती है जो किसी को दुःख नहीं देती।",
+  "lang": "hi",
+  "label": "Prayer to the Jinvani: Learn more",
+  "source": "balbodh-pathmala-2",
+  "locator": "lesson 8",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
   "id": "l-bb2-jinvani-stuti.daily_life.0",
   "text": "Taking refuge in the Jinvani means returning to it day after day: reading or hearing it and bowing to it with respect.",
   "lang": "en",
@@ -9589,6 +10012,19 @@
   "state": "pending"
  },
  {
+  "id": "l-bb2-jinvani-stuti.daily_life.1",
+  "text": "जिनवाणी की शरण लेने का अर्थ है उसके पास बार-बार लौटना: उसे पढ़ना या सुनना और आदर से नमन करना।",
+  "lang": "hi",
+  "label": "Prayer to the Jinvani: In daily life",
+  "source": "balbodh-pathmala-2",
+  "locator": "lesson 8",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
   "id": "l-bb3-dev-darshan.meaning.0",
   "text": "A prayer said on seeing the Lord: until now I suffered because I did not know you or my own qualities. Now I wish to turn to the good of my soul, speak kindly, study scripture, one day become a Digambar monk, and finally become free.",
   "lang": "en",
@@ -9599,6 +10035,18 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb3-dev-darshan.meaning.1",
+  "text": "आज तक आपको जाने बिना और अपने गुणों को पहिचाने बिना अनंत दुःख पाये हैं।",
+  "lang": "hi",
+  "label": "Dev Darshan prayer: Meaning",
+  "source": "balbodh-pathmala-3",
+  "locator": "lesson 1",
+  "basis": "direct",
+  "tradition": "digambar",
+  "register": "commentarial",
   "state": "pending"
  },
  {
@@ -9641,6 +10089,19 @@
  },
  {
   "id": "l-bb3-dev-darshan.learn_more.1",
+  "text": "स्तुति पहले अतीत को देखती है: कहने वाले ने संसार को अपना मानकर, पाँच इंद्रियों के भोगों में सुख खोजकर और स्व-पर का भेद न जानकर दुःख पाया। अब मोह चला गया है, रुचि आत्मा के हित की ओर हुई है और मन सत्संग में रमता है।",
+  "lang": "hi",
+  "label": "Dev Darshan prayer: Learn more",
+  "source": "balbodh-pathmala-3",
+  "locator": "lesson 1",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb3-dev-darshan.learn_more.2",
   "text": "The later verses name the monk's path the speaker longs for: evenness of mind, the twelve reflections, the twenty-eight basic virtues, bearing the twenty-two hardships, the ten virtues and twelve kinds of austerity; stopping new karma and shedding the old, then resting in the self and becoming a Jina who teaches.",
   "lang": "en",
   "label": "Dev Darshan prayer: Learn more",
@@ -9650,6 +10111,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb3-dev-darshan.learn_more.3",
+  "text": "आगे के पद्य उस मुनि-मार्ग का नाम लेते हैं जिसकी वक्ता कामना करता है: समता भाव, बारह भावनाएँ, अट्ठाईस मूलगुण, बाईस परीषहों को सहना, दश धर्म और बारह प्रकार के तप; नए कर्मों का रुकना और पुराने का झड़ना, फिर आत्मा में लीन होकर उपदेश देने वाले जिन बनना।",
+  "lang": "hi",
+  "label": "Dev Darshan prayer: Learn more",
+  "source": "balbodh-pathmala-3",
+  "locator": "lesson 1",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -9663,6 +10137,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb3-dev-darshan.daily_life.1",
+  "text": "दूसरा पद्य आज से अभ्यास के लिए आदतें बताता है: मधुर वचन, सज्जनों की प्रशंसा, अच्छे ग्रंथों का अध्ययन और दूसरों के दोषों पर ध्यान न देना।",
+  "lang": "hi",
+  "label": "Dev Darshan prayer: In daily life",
+  "source": "balbodh-pathmala-3",
+  "locator": "lesson 1",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -9730,6 +10217,19 @@
  },
  {
   "id": "l-bb3-panch-parmeshthi.learn_more.1",
+  "text": "अरिहंत अनंत दर्शन, ज्ञान, सुख और वीर्य के धनी होते हैं। शास्त्र में छियालीस गुण गिनाए गए हैं, पर उनमें बहुत से शरीर या बाहरी वैभव से संबंधित हैं और केवल तीर्थंकर अरिहंतों में होते हैं; चार अनंत प्रत्येक अरिहंत के होते हैं और वही उनके वास्तविक गुण हैं। पाठ सिद्धों के आठ गुण भी बताता है, जो लोक के शिखर पर विराजते हैं।",
+  "lang": "hi",
+  "label": "The five supreme beings: Learn more",
+  "source": "balbodh-pathmala-3",
+  "locator": "lesson 2",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb3-panch-parmeshthi.learn_more.2",
   "text": "Acharyas, Upadhyayas and Sadhus are all monks who have given up every possession and experience the soul. An Acharya also gives teaching, initiation and atonement; an Upadhyaya studies and teaches the scriptures; a Sadhu keeps the twenty-eight basic virtues and stays absorbed in knowledge and meditation.",
   "lang": "en",
   "label": "The five supreme beings: Learn more",
@@ -9739,6 +10239,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb3-panch-parmeshthi.learn_more.3",
+  "text": "आचार्य, उपाध्याय और साधु तीनों ऐसे मुनि हैं जिन्होंने सब परिग्रह छोड़ दिया है और आत्मा का अनुभव करते हैं। आचार्य उपदेश, दीक्षा और प्रायश्चित्त भी देते हैं; उपाध्याय शास्त्रों का अध्ययन और अध्यापन करते हैं; साधु अट्ठाईस मूलगुणों का पालन करते हैं और ज्ञान-ध्यान में लीन रहते हैं।",
+  "lang": "hi",
+  "label": "The five supreme beings: Learn more",
+  "source": "balbodh-pathmala-3",
+  "locator": "lesson 2",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -9752,6 +10265,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb3-panch-parmeshthi.daily_life.1",
+  "text": "णमोकार मंत्र पढ़ते समय पाँचों के केवल नाम नहीं, उनके गुणों का भी स्मरण करें।",
+  "lang": "hi",
+  "label": "The five supreme beings: In daily life",
+  "source": "balbodh-pathmala-3",
+  "locator": "lesson 2",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -9819,6 +10345,19 @@
  },
  {
   "id": "l-bb3-ashta-moolgun.learn_more.1",
+  "text": "कारण बताए गए हैं: शहद मधुमक्खियों का वमन है और उसमें बहुत से त्रस जीवों की हिंसा होती है; मदिरा पदार्थों को सड़ाकर बनती है और विवेक को नष्ट करती है; मांस हिंसा के बिना नहीं मिलता और अंडे को भी मांस माना गया है; पाँच उदुम्बर फलों में बहुत से जीव होते हैं।",
+  "lang": "hi",
+  "label": "The eight basic virtues of a householder: Learn more",
+  "source": "balbodh-pathmala-3",
+  "locator": "lesson 3",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb3-ashta-moolgun.learn_more.2",
   "text": "To the question whether self-knowledge should come first, the lesson answers that someone given to liquor and meat cannot reach it, so those who want self-knowledge adopt these eight.",
   "lang": "en",
   "label": "The eight basic virtues of a householder: Learn more",
@@ -9828,6 +10367,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb3-ashta-moolgun.learn_more.3",
+  "text": "इस प्रश्न पर कि क्या आत्मज्ञान पहले नहीं होना चाहिए, पाठ उत्तर देता है कि जो मदिरा और मांस में लगा है वह उसे नहीं पा सकता, इसलिए आत्मज्ञान चाहने वाले इन आठ को अपनाते हैं।",
+  "lang": "hi",
+  "label": "The eight basic virtues of a householder: Learn more",
+  "source": "balbodh-pathmala-3",
+  "locator": "lesson 3",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -9841,6 +10393,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb3-ashta-moolgun.daily_life.1",
+  "text": "मद्य, मांस और अंडे, शहद तथा पाँच उदुम्बर फलों से बचें, क्योंकि इनमें से प्रत्येक में बहुत से जीवों की हिंसा होती है; मद्य विवेक को भी हर लेता है।",
+  "lang": "hi",
+  "label": "The eight basic virtues of a householder: In daily life",
+  "source": "balbodh-pathmala-3",
+  "locator": "lesson 3",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -9907,6 +10472,19 @@
   "state": "pending"
  },
  {
+  "id": "l-bb3-indriyan.learn_more.1",
+  "text": "इंद्रियाँ ज्ञान में सहायक हैं, पर वे आत्मा को भोगों की ओर भी खींचती हैं। उन्हीं से स्पर्श, रस, गंध, रूप और शब्द आते हैं, जो सब पुद्गल के हैं। इसलिए इंद्रियों से केवल पर को जानने वाला ज्ञान अल्प है, इंद्रिय-सुख की तरह; जो ज्ञान और आनंद इंद्रियों पर निर्भर नहीं हैं, उन्हीं की खोज करनी चाहिए।",
+  "lang": "hi",
+  "label": "The five senses: Learn more",
+  "source": "balbodh-pathmala-3",
+  "locator": "lesson 4",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
   "id": "l-bb3-indriyan.daily_life.0",
   "text": "Conquering the senses means not getting caught up in their pleasures.",
   "lang": "en",
@@ -9917,6 +10495,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb3-indriyan.daily_life.1",
+  "text": "इंद्रियों को जीतने का अर्थ है उनके भोगों में न उलझना।",
+  "lang": "hi",
+  "label": "The five senses: In daily life",
+  "source": "balbodh-pathmala-3",
+  "locator": "lesson 4",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -9983,6 +10574,19 @@
   "state": "pending"
  },
  {
+  "id": "l-bb3-bhakshyabhakshya.learn_more.1",
+  "text": "अभक्ष्य में वे वस्तुएँ भी आती हैं जिन्हें शिष्ट लोग त्याग देते हैं, जैसे थूक या मल, और स्वास्थ्य को हानि पहुँचाने वाली हर चीज: जानकर हानिकारक वस्तु खाना बहुत तीव्र लालसा दिखाता है। पाठ के मित्र बाज़ार की बनी वस्तुएँ खाने से भी मना करते हैं।",
+  "lang": "hi",
+  "label": "What is fit to eat: Learn more",
+  "source": "balbodh-pathmala-3",
+  "locator": "lesson 5",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
   "id": "l-bb3-bhakshyabhakshya.daily_life.0",
   "text": "Examples to avoid: the udumbar fruits; root vegetables such as potato, carrot, radish, sweet potato, garlic and onion; alcohol, opium, bhang, ganja and tobacco.",
   "lang": "en",
@@ -9993,6 +10597,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb3-bhakshyabhakshya.daily_life.1",
+  "text": "बचने योग्य उदाहरण: उदुम्बर फल; आलू, गाजर, मूली, शकरकंद, लहसुन और प्याज जैसे जमीकंद; मदिरा, अफीम, भाँग, गाँजा और तंबाकू।",
+  "lang": "hi",
+  "label": "What is fit to eat: In daily life",
+  "source": "balbodh-pathmala-3",
+  "locator": "lesson 5",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -10072,6 +10689,19 @@
  },
  {
   "id": "l-bb3-dravya-gun-paryay.learn_more.1",
+  "text": "छह सामान्य गुण: अस्तित्व, यानी द्रव्य कभी नष्ट नहीं होता और उसे किसी ने बनाया नहीं; वस्तुत्व, यानी उसका अपना प्रयोजन होता है; द्रव्यत्व, यानी उसकी अवस्था बदलती रहती है और बदलने के लिए किसी दूसरे की आवश्यकता नहीं; प्रमेयत्व, यानी वह जाना जा सकता है, पूरी तरह सर्वज्ञ द्वारा; अगुरुलघुत्व, यानी वह कभी दूसरे द्रव्य में नहीं बदलता और उसके गुण बिखरते नहीं; प्रदेशत्व, यानी उसका कोई आकार होता है।",
+  "lang": "hi",
+  "label": "Substance, quality and mode: Learn more",
+  "source": "balbodh-pathmala-3",
+  "locator": "lesson 6",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb3-dravya-gun-paryay.learn_more.2",
   "text": "Special qualities belong only to their own kind: knowledge, perception, conduct and bliss to the soul; touch, taste, smell and colour to matter.",
   "lang": "en",
   "label": "Substance, quality and mode: Learn more",
@@ -10081,6 +10711,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb3-dravya-gun-paryay.learn_more.3",
+  "text": "विशेष गुण केवल अपनी जाति में ही होते हैं: ज्ञान, दर्शन, चारित्र और सुख जीव में; स्पर्श, रस, गंध और वर्ण पुद्गल में।",
+  "lang": "hi",
+  "label": "Substance, quality and mode: Learn more",
+  "source": "balbodh-pathmala-3",
+  "locator": "lesson 6",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -10119,6 +10762,18 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb3-neminath.meaning.1",
+  "text": "सौरीपुर के राजा समुद्रविजय के राजकुमार थे, श्रीकृष्ण के चचेरे भाई थे।",
+  "lang": "hi",
+  "label": "Bhagwan Neminath: Meaning",
+  "source": "balbodh-pathmala-3",
+  "locator": "lesson 7",
+  "basis": "direct",
+  "tradition": "digambar",
+  "register": "commentarial",
   "state": "pending"
  },
  {
@@ -10161,6 +10816,19 @@
  },
  {
   "id": "l-bb3-neminath.learn_more.1",
+  "text": "पाठ इस प्रचलित कथन को सुधारता है कि नेमिनाथ ने अपनी पत्नी राजुल को छोड़ा: उनकी सगाई हुई थी, विवाह कभी नहीं हुआ, और वे जीवन भर ब्रह्मचारी रहे। उन्होंने बाहरी परिग्रह और भीतरी राग-द्वेष दोनों छोड़े।",
+  "lang": "hi",
+  "label": "Bhagwan Neminath: Learn more",
+  "source": "balbodh-pathmala-3",
+  "locator": "lesson 7",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb3-neminath.learn_more.2",
   "text": "After complete knowledge he travelled and taught for about seven hundred years and attained liberation from Girnar at the age of one thousand. Rajul also practised austerity there, and Girnar is counted second only to Shikharji among places of liberation in Jain society.",
   "lang": "en",
   "label": "Bhagwan Neminath: Learn more",
@@ -10170,6 +10838,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb3-neminath.learn_more.3",
+  "text": "केवलज्ञान के बाद उन्होंने लगभग सात सौ वर्ष तक विहार और उपदेश किया और एक हजार वर्ष की आयु में गिरनार से मोक्ष पाया। राजुल ने भी वहीं तप किया, और जैन समाज में गिरनार को मोक्ष-स्थानों में शिखरजी के बाद दूसरा माना जाता है।",
+  "lang": "hi",
+  "label": "Bhagwan Neminath: Learn more",
+  "source": "balbodh-pathmala-3",
+  "locator": "lesson 7",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -10183,6 +10864,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb3-neminath.daily_life.1",
+  "text": "मूक पशुओं के प्रति करुणा ने ही नेमिनाथ का जीवन मोड़ा; अपने उत्सवों के पीछे छिपे दुःख को देखें।",
+  "lang": "hi",
+  "label": "Bhagwan Neminath: In daily life",
+  "source": "balbodh-pathmala-3",
+  "locator": "lesson 7",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -10224,6 +10918,19 @@
   "state": "pending"
  },
  {
+  "id": "l-bb3-jinvani-stuti.idea.1",
+  "text": "दूसरे भाग में वह अज्ञान के घोर अंधकार में दीपक है: उसके बिना हम वस्तुओं को जैसी हैं वैसी नहीं जान सकते।",
+  "lang": "hi",
+  "label": "Prayer to the Jinvani (Veer Himachal): The idea",
+  "source": "balbodh-pathmala-3",
+  "locator": "lesson 8",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
   "id": "l-bb3-jinvani-stuti.learn_more.0",
   "text": "The river breaks through the great mountain of delusion, removes the world's ignorance and heat of suffering, rises in waves of the many standpoints (saptabhangi) and joins the ocean of knowledge. The devotee takes it in cupped hands, as far as their understanding allows, and places it on their head.",
   "lang": "en",
@@ -10234,6 +10941,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-bb3-jinvani-stuti.learn_more.1",
+  "text": "नदी मोह के महान पर्वत को भेदती है, संसार के अज्ञान और दुःख की तपन को हरती है, अनेक नयों (सप्तभंगी) की तरंगों में उठती है और ज्ञान के सागर में मिल जाती है। भक्त उसे अपनी समझ के अनुसार अंजलि में लेकर मस्तक पर धारण करता है।",
+  "lang": "hi",
+  "label": "Prayer to the Jinvani (Veer Himachal): Learn more",
+  "source": "balbodh-pathmala-3",
+  "locator": "lesson 8",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -10250,6 +10970,19 @@
   "state": "pending"
  },
  {
+  "id": "l-bb3-jinvani-stuti.daily_life.1",
+  "text": "शास्त्र को कृतज्ञता से नमन करें और उसे वह दीपक बनाएँ जिससे आप अपनी समझ को जाँचते हैं।",
+  "lang": "hi",
+  "label": "Prayer to the Jinvani (Veer Himachal): In daily life",
+  "source": "balbodh-pathmala-3",
+  "locator": "lesson 8",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
   "id": "l-vv1-dev-stuti.meaning.0",
   "text": "The first couplet of Pandit Daulatram's prayer: victory to the Jina, who knows all that can be known yet stays absorbed in the bliss of the soul, free of delusion, attachment, aversion and ignorance.",
   "lang": "en",
@@ -10260,6 +10993,18 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-vv1-dev-stuti.meaning.1",
+  "text": "सकल ज्ञेय ज्ञायक तदपि, निजानंद रसलीन |\nसो जिनेंद्र जयवंत नित, अरिरजरहस विहीन ||1||",
+  "lang": "hi",
+  "label": "Daulatram's prayer on seeing the Jina: Meaning",
+  "source": "vitrag-vigyan-1",
+  "locator": "lesson 1",
+  "basis": "direct",
+  "tradition": "digambar",
+  "register": "commentarial",
   "state": "pending"
  },
  {
@@ -10351,6 +11096,19 @@
   "state": "pending"
  },
  {
+  "id": "l-vv1-atma-parmatma.idea.1",
+  "text": "बहिरात्मा शरीर और बाहरी वस्तुओं को ही स्वयं मानता है। अंतरात्मा आत्मा को शरीर से भिन्न जानता है। पुरुषार्थ से अंतरात्मा परमात्मा बनता है: शरीर सहित अरिहंत या शरीर रहित सिद्ध।",
+  "lang": "hi",
+  "label": "Self and supreme self: The idea",
+  "source": "vitrag-vigyan-1",
+  "locator": "lesson 2",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
   "id": "l-vv1-atma-parmatma.daily_life.0",
   "text": "अतः सब को पुरुषार्थपूर्वक बहिरात्मपन छोड़कर अन्तरात्मा बनकर परमात्मा बनने की भावना करनी चाहिये।",
   "lang": "hi",
@@ -10439,6 +11197,19 @@
   "state": "pending"
  },
  {
+  "id": "l-vv1-sat-tattva.daily_life.1",
+  "text": "पाठ शुभ और अशुभ दोनों राग को, और इसलिए पुण्य और पाप दोनों को, आस्रव और बंध मानता है; सुख का मार्ग अपनी आत्मा की ओर ध्यान देना है।",
+  "lang": "hi",
+  "label": "The seven realities: In daily life",
+  "source": "vitrag-vigyan-1",
+  "locator": "lesson 3",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
   "id": "l-vv1-shat-avashyak.meaning.0",
   "text": "देवपूजा गुरुपास्ति, स्वाध्यायः संयमस्तपः। दानञ्चेति गृहस्थानां, षट् कर्माणि दिने दिने।।",
   "lang": "hi",
@@ -10448,6 +11219,19 @@
   "basis": "direct",
   "tradition": "digambar",
   "register": "commentarial",
+  "state": "pending"
+ },
+ {
+  "id": "l-vv1-shat-avashyak.meaning.1",
+  "text": "Worship of the deity, service of the teacher, study of scripture, self-restraint, austerity and charity: these are the householder's six duties, to be done every day.",
+  "lang": "en",
+  "label": "The six daily duties of a householder: Meaning",
+  "source": "vitrag-vigyan-1",
+  "locator": "lesson 4",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -10511,6 +11295,18 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-vv1-karma.meaning.1",
+  "text": "कर्म के उदय में यह जीव मोह-राग-द्वेष रूपी विकारी भाव रूप होता है, उन्हें भाव-कर्म कहते हैं",
+  "lang": "hi",
+  "label": "Karma: Meaning",
+  "source": "vitrag-vigyan-1",
+  "locator": "lesson 5",
+  "basis": "direct",
+  "tradition": "digambar",
+  "register": "commentarial",
   "state": "pending"
  },
  {
@@ -10602,6 +11398,19 @@
   "state": "pending"
  },
  {
+  "id": "l-vv1-raksha-bandhan.idea.1",
+  "text": "बलि, जो मुनि श्रुतसागर से शास्त्रार्थ में हारा हुआ पूर्व मंत्री था, सात दिन के लिए राज्य पाकर मुनियों को सताने लगा। मुनि विष्णुकुमार ने मुनि-पद छोड़कर वामन का रूप लिया, तीन पग भूमि माँगी, विशाल रूप धारण किया और मुनियों की रक्षा की; बाद में प्रायश्चित्त करके पुनः दीक्षा ली।",
+  "lang": "hi",
+  "label": "Raksha Bandhan: The idea",
+  "source": "vitrag-vigyan-1",
+  "locator": "lesson 6",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
   "id": "l-vv1-raksha-bandhan.daily_life.0",
   "text": "अतः प्रत्येक आत्मार्थी को चाहिये कि वह जगत् के प्रपंचों से दूर रहकर तत्त्वाभ्यास में प्रयत्नशील रहे। यही संसार-बंधन से रक्षा का सच्चा उपाय है।",
   "lang": "hi",
@@ -10637,6 +11446,18 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-vv1-jambuswami.meaning.1",
+  "text": "उनके बाद गौतम स्वामी, सुधर्माचार्य और जम्बूस्वामी पूर्ण वीतरागी और केवलज्ञानी हुए।",
+  "lang": "hi",
+  "label": "Jambuswami: Meaning",
+  "source": "vitrag-vigyan-1",
+  "locator": "lesson 7",
+  "basis": "direct",
+  "tradition": "digambar",
+  "register": "commentarial",
   "state": "pending"
  },
  {
@@ -10678,6 +11499,19 @@
   "state": "pending"
  },
  {
+  "id": "l-vv1-jambuswami.daily_life.1",
+  "text": "सच्चा जीवन हमारे आसपास के लोगों को बदल सकता है, उसे भी जो बुरे इरादे से आया हो।",
+  "lang": "hi",
+  "label": "Jambuswami: In daily life",
+  "source": "vitrag-vigyan-1",
+  "locator": "lesson 7",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
   "id": "l-vv1-barah-bhavna.meaning.0",
   "text": "The twelve reflections: impermanence, no refuge, wandering in the world, aloneness, separateness, impurity of the body, inflow, stoppage, shedding, the universe, the rarity of enlightenment, and dharma.",
   "lang": "en",
@@ -10688,6 +11522,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-vv1-barah-bhavna.meaning.1",
+  "text": "बारह भावनाएँ: अनित्य, अशरण, संसार, एकत्व, अन्यत्व, अशुचि, आस्रव, संवर, निर्जरा, लोक, बोधिदुर्लभ और धर्म।",
+  "lang": "hi",
+  "label": "The twelve reflections: Meaning",
+  "source": "vitrag-vigyan-1",
+  "locator": "lesson 8",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -10729,6 +11576,19 @@
   "state": "pending"
  },
  {
+  "id": "l-vv1-barah-bhavna.daily_life.1",
+  "text": "प्रतिदिन एक भावना लें और कुछ मिनट शांति से उस पर विचार करें।",
+  "lang": "hi",
+  "label": "The twelve reflections: In daily life",
+  "source": "vitrag-vigyan-1",
+  "locator": "lesson 8",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
   "id": "l-vv2-dev-shastra-guru.meaning.0",
   "text": "सच्चा देव वही है जो वीतराग, सर्वज्ञ और हितोपदेशी हो।",
   "lang": "hi",
@@ -10738,6 +11598,19 @@
   "basis": "direct",
   "tradition": "digambar",
   "register": "commentarial",
+  "state": "pending"
+ },
+ {
+  "id": "l-vv2-dev-shastra-guru.meaning.1",
+  "text": "The true deity is the one who is free of attachment, all-knowing and a teacher of what is good for all.",
+  "lang": "en",
+  "label": "The true god, scripture and teacher: Meaning",
+  "source": "vitrag-vigyan-2",
+  "locator": "lesson 2",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -10854,6 +11727,19 @@
   "state": "pending"
  },
  {
+  "id": "l-vv2-tattva-bhool.daily_life.1",
+  "text": "जब कोई इच्छा उठे तो देखें कि उसकी पूर्ति से अगली इच्छा जन्म लेती है; एक छोटी इच्छा को बिना पूरी किए गुज़र जाने दें।",
+  "lang": "hi",
+  "label": "Mistakes about the seven tattvas: In daily life",
+  "source": "vitrag-vigyan-2",
+  "locator": "lesson 3",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
   "id": "l-vv2-char-anuyog.meaning.0",
   "text": "शास्त्र तो जिनवाणी को कहते हैं, उसमें तो वीतरागता का पोषण होता है। उसके कथन करने की विधियाँ चार हैं; जिन्हें अनुयोग कहते हैं",
   "lang": "hi",
@@ -10892,6 +11778,19 @@
   "state": "pending"
  },
  {
+  "id": "l-vv2-char-anuyog.idea.1",
+  "text": "प्रथमानुयोग महापुरुषों के चरित और पुण्य-पाप का फल बताता है। करणानुयोग आत्मा की अवस्थाओं, कर्म और लोक की रचना का वर्णन करता है। चरणानुयोग श्रावक और मुनि के आचार के नियम देता है। द्रव्यानुयोग द्रव्यों, तत्त्वों और स्व-पर के भेद को समझाता है। चारों का लक्ष्य वीतरागता है।",
+  "lang": "hi",
+  "label": "The four expositions (anuyoga): The idea",
+  "source": "vitrag-vigyan-2",
+  "locator": "lesson 4",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
   "id": "l-vv2-char-anuyog.daily_life.0",
   "text": "When you hear a story from scripture, ask what it shows about attachment and its fruit.",
   "lang": "en",
@@ -10902,6 +11801,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-vv2-char-anuyog.daily_life.1",
+  "text": "शास्त्र की कथा सुनें तो पूछें कि वह राग और उसके फल के बारे में क्या दिखाती है।",
+  "lang": "hi",
+  "label": "The four expositions (anuyoga): In daily life",
+  "source": "vitrag-vigyan-2",
+  "locator": "lesson 4",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -10943,6 +11855,19 @@
   "state": "pending"
  },
  {
+  "id": "l-vv2-teen-lok.idea.1",
+  "text": "मध्यलोक जंबूद्वीप के चारों ओर द्वीपों और समुद्रों के वलय हैं; जंबूद्वीप के बीच में सुमेरु पर्वत है और छह पर्वतों से बँटे सात क्षेत्र हैं। नीचे सात नरक हैं; ऊपर सोलह स्वर्ग, उससे ऊपर के देव-आवास और सबसे ऊपर मुक्त जीवों का स्थान है।",
+  "lang": "hi",
+  "label": "The three worlds: The idea",
+  "source": "vitrag-vigyan-2",
+  "locator": "lesson 5",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
   "id": "l-vv2-teen-lok.daily_life.0",
   "text": "Remember that births in all three worlds follow one's own actions and inner states.",
   "lang": "en",
@@ -10953,6 +11878,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-vv2-teen-lok.daily_life.1",
+  "text": "याद रखें कि तीनों लोकों में जन्म अपने कर्मों और भावों के अनुसार होता है।",
+  "lang": "hi",
+  "label": "The three worlds: In daily life",
+  "source": "vitrag-vigyan-2",
+  "locator": "lesson 5",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -10968,6 +11906,19 @@
   "state": "pending"
  },
  {
+  "id": "l-vv2-ahimsa.meaning.1",
+  "text": "The arising of impure feelings such as attachment, aversion and delusion is itself violence; their not arising is non-violence.",
+  "lang": "en",
+  "label": "Non-violence examined: Meaning",
+  "source": "vitrag-vigyan-2",
+  "locator": "lesson 7",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
   "id": "l-vv2-ahimsa.idea.0",
   "text": "Violence is first against one's own soul. Hurting others is violence too, because carelessness and passion are in it; so gross violence has to be given up before the inner kind can be understood.",
   "lang": "en",
@@ -10978,6 +11929,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-vv2-ahimsa.idea.1",
+  "text": "हिंसा पहले अपनी ही आत्मा के विरुद्ध है। दूसरों को पीड़ा देना भी हिंसा है, क्योंकि उसमें प्रमाद और कषाय होते हैं; इसलिए भीतरी हिंसा को समझने से पहले स्थूल हिंसा छोड़नी पड़ती है।",
+  "lang": "hi",
+  "label": "Non-violence examined: The idea",
+  "source": "vitrag-vigyan-2",
+  "locator": "lesson 7",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -11019,6 +11983,19 @@
   "state": "pending"
  },
  {
+  "id": "l-vv2-ashtahnika.meaning.1",
+  "text": "कार्तिक, फाल्गुन और आषाढ़ के अंतिम आठ दिनों में देव नन्दीश्वर द्वीप जाते हैं और हम यहाँ पूजा करते हैं। यह पर्व वर्ष में तीन बार, अष्टमी से पूर्णिमा तक चलता है।",
+  "lang": "hi",
+  "label": "The Ashtahnika festival: Meaning",
+  "source": "vitrag-vigyan-2",
+  "locator": "lesson 8",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
   "id": "l-vv2-ashtahnika.idea.0",
   "text": "धार्मिक पर्वो का प्रयोजन तो आत्मा में वीतरागभाव की वृद्धि करने का है।",
   "lang": "hi",
@@ -11057,6 +12034,19 @@
   "state": "pending"
  },
  {
+  "id": "l-vv2-ashtahnika.daily_life.1",
+  "text": "इन दिनों कुछ संयम रखें, पूजा में जाएँ और जो सीखा है उसकी चर्चा करें।",
+  "lang": "hi",
+  "label": "The Ashtahnika festival: In daily life",
+  "source": "vitrag-vigyan-2",
+  "locator": "lesson 8",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
   "id": "l-vv2-dsg-stuti.meaning.0",
   "text": "From Dr. Hukamchand Bharill's prayer: today I understand that freedom from attachment is dharma, and that to think attachment is dharma is wrong belief. Only what nourishes that freedom is the Jina's word, which keeps showing the way to liberation.",
   "lang": "en",
@@ -11067,6 +12057,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-vv2-dsg-stuti.meaning.1",
+  "text": "डॉ. हुकमचंद भारिल्ल की स्तुति से: आज मैं समझता हूँ कि वीतरागता ही धर्म है और राग को धर्म मानना मिथ्यात्व है। जो इस वीतरागता का पोषक है, वही जिनवाणी है, जो मोक्ष का मार्ग दिखाती रहती है।",
+  "lang": "hi",
+  "label": "Prayer to Dev, Shastra and Guru: Meaning",
+  "source": "vitrag-vigyan-2",
+  "locator": "lesson 10",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
@@ -11083,6 +12086,19 @@
   "state": "pending"
  },
  {
+  "id": "l-vv2-dsg-stuti.idea.1",
+  "text": "स्तुति तीनों को क्रम से लेती है: वह देव जो कुछ माँगते नहीं और आदर्श के सिवा कुछ देते नहीं, शास्त्र, और दिगंबर गुरु जिनका जीवन उनकी शिक्षा दिखाता है।",
+  "lang": "hi",
+  "label": "Prayer to Dev, Shastra and Guru: The idea",
+  "source": "vitrag-vigyan-2",
+  "locator": "lesson 10",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
   "id": "l-vv2-dsg-stuti.daily_life.0",
   "text": "Say one line of the prayer slowly and ask what you usually expect from God.",
   "lang": "en",
@@ -11093,6 +12109,19 @@
   "tradition": "digambar",
   "register": "commentarial",
   "note": "Plain-English summary written by this project from the cited source; awaiting review.",
+  "state": "pending"
+ },
+ {
+  "id": "l-vv2-dsg-stuti.daily_life.1",
+  "text": "स्तुति की एक पंक्ति धीरे-धीरे पढ़ें और पूछें कि आप सामान्यतः भगवान से क्या अपेक्षा रखते हैं।",
+  "lang": "hi",
+  "label": "Prayer to Dev, Shastra and Guru: In daily life",
+  "source": "vitrag-vigyan-2",
+  "locator": "lesson 10",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
   "state": "pending"
  },
  {
