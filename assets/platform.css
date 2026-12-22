@@ -172,3 +172,30 @@ ol.steps li{padding:0;border-bottom:0}ol.steps .row-link{flex:1}
 @media (hover:hover) and (pointer:fine){.tip:hover .tipbox{display:block}}
 .rights .tip{margin-inline-start:.5rem}
 .info,.lg .info,.lg button.info{background:none;border:0;border-radius:0;box-shadow:none;min-height:2.75rem;min-width:2.75rem;color:var(--accent)}
+
+/* topic hub, home cards, keep reading */
+.newcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.25rem;margin:1.25rem 0}
+.newcard h2{margin:.25rem 0 .5rem;font-family:var(--display);font-size:1.5rem;color:var(--label)}
+.newcard p{margin:0 0 .75rem;color:var(--label-2)}
+.newcard .row{margin:.5rem 0 0}
+.newcard .btn.go{background:var(--accent);color:var(--on-accent);font-weight:600}
+ul.topics{list-style:none;margin:.5rem 0 1rem;padding:0;display:grid;gap:.75rem}
+a.topic{display:flex;flex-direction:column;gap:.25rem;padding:1rem 1.25rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);text-decoration:none;color:var(--label);min-height:44px;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+a.topic .t{font-family:var(--display);font-size:1.25rem;font-weight:700;color:var(--accent);line-height:1.3}
+a.topic .b{color:var(--label-2)}
+a.topic .n{font-size:.875rem;color:var(--label-2);font-variant-numeric:tabular-nums}
+a.topic:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+@media (hover:hover) and (pointer:fine){a.topic:hover{border-color:var(--accent)}}
+html[data-ui=hi] a.topic .t,html[data-ui=hi] a.topic .b,html[data-ui=hi] .newcard p{line-height:1.7}
+.topic-group{scroll-margin-top:4rem}
+.topic-group h2{font-family:var(--display);font-size:1.4rem;margin:2rem 0 .25rem}
+.keep{margin-top:2rem;border-top:1px solid var(--line);padding-top:.25rem}
+.keep h2{margin-top:1rem}
+/* reading pages: no box when there is only one tradition's account */
+.acct:not([data-t]){border:0;padding:0;margin:.75rem 0}
+.acct:not([data-t])>p:first-child{font-family:var(--display);font-size:1.3rem;line-height:1.5;color:var(--label);margin:.5rem 0 1rem}
+.acct:not([data-t]) h2{font-family:var(--display);font-size:1.35rem;margin:2rem 0 .5rem;padding-top:1rem;border-top:1px solid var(--line)}
+.acct:not([data-t])>p:first-child+h2{border-top:0}
+.acct:not([data-t]) ul.plain{padding-left:1.25rem}
+.acct:not([data-t]) ul.plain li{margin:0 0 .75rem;font-size:1.0625rem}
+html[data-ui=hi] .acct:not([data-t])>p:first-child{line-height:1.7}
