@@ -71,4 +71,47 @@
   marks();
   apply();
   if ("serviceWorker" in navigator && location.protocol !== "file:") navigator.serviceWorker.register(new URL("sw.js", document.currentScript ? document.currentScript.src.replace(/assets\/[^/]*$/, "") : location.href)).catch(function () {});
+
+  // tirths map: area buttons, round move dial and zoom buttons (the page works without this; the numbered list below is the fallback)
+  (function () {
+    var fig = d.querySelector('[data-map]'); if (!fig) return;
+    var svg = fig.querySelector('svg'), ctl = fig.querySelector('.mapctl'), W = +fig.dataset.w, H = +fig.dataset.h;
+    if (!ctl) return;
+    var btns = ctl.querySelectorAll('button'), pad = fig.querySelector('.pad'), zm = fig.querySelector('.zm'), zin = zm.querySelector('[data-z=in]'), zout = zm.querySelector('[data-z=out]');
+    var mk = fig.querySelectorAll('.mk'), cx = W / 2, cy = H / 2, z = 1, tm = null;
+    function clamp() { z = Math.min(Math.max(z, 1), 8); cx = Math.min(Math.max(cx, W / z / 2), W - W / z / 2); cy = Math.min(Math.max(cy, H / z / 2), H - H / z / 2); }
+    function draw() {
+      clamp();
+      var w = W / z, h = H / z, x0 = cx - w / 2, y0 = cy - h / 2;
+      svg.setAttribute('viewBox', x0.toFixed(1) + ' ' + y0.toFixed(1) + ' ' + w.toFixed(1) + ' ' + h.toFixed(1));
+      var t = Math.min(Math.max((z - 2) / 2, 0), 1);
+      [].forEach.call(mk, function (a) {
+        var x = +a.dataset.x, y = +a.dataset.y, bx = +(a.dataset.bx || 0) * t, by = +(a.dataset.by || 0) * t, east = a.dataset.bx !== undefined;
+        a.setAttribute('transform', 'translate(' + x + ' ' + y + ') scale(' + (1 / z).toFixed(3) + ')');
+        a.querySelector('.bd').setAttribute('transform', 'translate(' + bx.toFixed(1) + ' ' + by.toFixed(1) + ')');
+        var l = a.querySelector('.lead'); l.setAttribute('x2', bx.toFixed(1)); l.setAttribute('y2', by.toFixed(1));
+        if (east) a.querySelector('.nm').classList.toggle('off', t < 0.5);
+      });
+      pad.hidden = z <= 1.05; zout.disabled = z <= 1.05; zin.disabled = z >= 7.95;
+    }
+    function unpress() { [].forEach.call(btns, function (o) { o.setAttribute('aria-pressed', 'false'); }); }
+    [].forEach.call(btns, function (b) {
+      b.addEventListener('click', function () { cx = +b.dataset.cx; cy = +b.dataset.cy; z = +b.dataset.z; unpress(); b.setAttribute('aria-pressed', 'true'); draw(); });
+    });
+    function move(dr) {
+      var k = 0.2 * W / z;
+      if (dr === 'l') cx -= k; else if (dr === 'r') cx += k; else if (dr === 'u') cy -= k; else cy += k;
+      unpress(); draw();
+    }
+    function zoom(dr) { z = dr === 'in' ? z * 1.2 : z / 1.2; unpress(); draw(); }
+    function stop() { if (tm) { clearInterval(tm); tm = null; } }
+    function hold(b, fn, arg) {
+      b.addEventListener('pointerdown', function (ev) { ev.preventDefault(); stop(); fn(arg); tm = setInterval(function () { fn(arg); }, 120); });
+      ['pointerup', 'pointerleave', 'pointercancel'].forEach(function (n) { b.addEventListener(n, stop); });
+      b.addEventListener('click', function (ev) { if (ev.detail === 0) fn(arg); });
+    }
+    [].forEach.call(pad.querySelectorAll('button'), function (b) { hold(b, move, b.dataset.d); });
+    [].forEach.call(zm.querySelectorAll('button'), function (b) { hold(b, zoom, b.dataset.z); });
+    ctl.hidden = false; zm.hidden = false; draw();
+  })();
 })();
