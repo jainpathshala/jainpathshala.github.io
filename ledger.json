@@ -8294,6 +8294,19 @@
   "state": "pending"
  },
  {
+  "id": "l-namokar.meaning.2",
+  "text": "Salutation to the Arihants.\nSalutation to the Siddhas.\nSalutation to the Acharyas.\nSalutation to the Upadhyayas.\nAnd salutation to all the Sadhus in the world.",
+  "lang": "en",
+  "label": "Namokar Mantra: Meaning",
+  "source": "shatkhandagama-pustak-01",
+  "locator": "book p.127",
+  "basis": "summarised",
+  "tradition": "digambar",
+  "register": "commentarial",
+  "note": "Draft translation written by this project with AI from the cited line; awaiting review.",
+  "state": "pending"
+ },
+ {
   "id": "l-namokar.idea.0",
   "text": "अरहंत, सिद्ध, आचार्य, उपाध्याय और साधु ये पाँचों परमेष्ठी कहलाते हैं।",
   "lang": "hi",
