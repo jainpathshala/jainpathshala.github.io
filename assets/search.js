@@ -41,7 +41,11 @@
     IDX.forEach(function (d) { var s = score(d, toks); if (s) hits.push([s, d]); });
     hits.sort(function (a, b) { return b[0] - a[0]; });
     var L = lang();
-    if (!hits.length) { var li0 = document.createElement("li"); li0.className = "none"; li0.textContent = L ? "\u0915\u0941\u091b \u0928\u0939\u0940\u0902 \u092e\u093f\u0932\u093e\u0964 \u091b\u094b\u091f\u093e \u0936\u092c\u094d\u0926 \u0906\u091c\u093c\u092e\u093e\u090f\u0901\u0964" : "Nothing found. Try a shorter word, or browse Learn and Explore."; out.appendChild(li0); return; }
+    if (!hits.length) { var li0 = document.createElement("li"); li0.className = "none"; li0.appendChild(document.createTextNode(L ? "\u0915\u0941\u091b \u0928\u0939\u0940\u0902 \u092e\u093f\u0932\u093e\u0964 \u091b\u094b\u091f\u093e \u0936\u092c\u094d\u0926 \u0906\u091c\u093c\u092e\u093e\u090f\u0901, \u092f\u093e \u092a\u0922\u093c\u0947\u0902: " : "Nothing found. Try a shorter word, or go to "));
+      [["start.html", "Start here", "\u092f\u0939\u093e\u0901 \u0938\u0947 \u0936\u0941\u0930\u0942 \u0915\u0930\u0947\u0902"], ["learn.html", "Learn", "\u0938\u0940\u0916\u0947\u0902"], ["explore.html", "Explore", "\u0916\u094b\u091c\u0947\u0902"]].forEach(function (x, k) {
+        if (k) li0.appendChild(document.createTextNode(L ? ", " : k === 2 ? ", or " : ", "));
+        var a0 = document.createElement("a"); a0.href = x[0]; a0.textContent = L ? x[2] : x[1]; li0.appendChild(a0); });
+      li0.appendChild(document.createTextNode(".")); out.appendChild(li0); return; }
     cnt.textContent = hits.length + (L ? " \u092a\u0930\u093f\u0923\u093e\u092e" : " results");
     hits.slice(0, 30).forEach(function (h) {
       var d = h[1], li = document.createElement("li"), a = document.createElement("a"), t = document.createElement("span"), m = document.createElement("small");
