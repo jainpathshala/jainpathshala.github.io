@@ -121,3 +121,11 @@ h1,h2{font-family:var(--display);font-weight:600}
 .dg .rc{fill:var(--tint);stroke:var(--line)}.dg .ro{fill:var(--surface);stroke:var(--line)}
 .dg .lim{fill:none;stroke:var(--accent);stroke-width:2;stroke-dasharray:4 3}.dg .ld{stroke:var(--label-2);stroke-width:1}
 .dg .lc-black{fill:#1d1b18}.dg .lc-blue{fill:#2f5d8a}.dg .lc-grey{fill:#9a9a94}.dg .lc-yellow{fill:#d9a521}.dg .lc-pink{fill:#d98aa0}.dg .lc-white{fill:#fbf8ef;stroke:var(--line)}
+.dg.mp svg{max-width:23rem}
+.dg .mpl{fill:var(--tint);stroke:var(--line);stroke-width:.4}
+.dg .mpd{stroke:var(--label-2);stroke-width:1}
+.dg .mpp{fill:var(--accent);stroke:var(--surface);stroke-width:1.5}
+.dg a .mpt{fill:var(--accent);text-decoration:underline}
+.dg a:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.lp{display:block;width:7.5rem;height:auto;margin:1rem auto}
+.lp .pt{fill:none;stroke:var(--line);stroke-width:1.5}.lp .pt.on{fill:var(--accent);stroke:var(--accent)}.lp .pc{fill:var(--accent)}

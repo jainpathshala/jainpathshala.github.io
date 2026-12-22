@@ -27,6 +27,8 @@
     var ls = d.querySelectorAll('[data-lesson]'), n = 0;
     [].forEach.call(ls, function (a) { var k = dn.indexOf(a.dataset.lesson) > -1; if (k) n++; var t = a.querySelector('.tick'); if (t) t.textContent = k ? '\u2713' : ''; });
     var pr = d.querySelector('[data-progress]'); if (pr && ls.length) pr.textContent = n + ' / ' + ls.length;
+    var pt = d.querySelectorAll('.lp .pt'); if (pt.length && ls.length) { var on = Math.floor(pt.length * n / ls.length); [].forEach.call(pt, function (x, i) { x.classList.toggle('on', i < on); }); }
+    var td = d.querySelector('[data-today]'); if (td && !td.dataset.set) { var li = td.children; if (li.length) { td.dataset.set = '1'; li[Math.floor(Date.now() / 86400000) % li.length].hidden = false; td.parentNode.hidden = false; } }
     var c = d.querySelector('[data-continue]'); if (c && last) { c.href = last + '.html'; c.hidden = false; }
   }
   d.addEventListener('click', function (ev) {
