@@ -291,7 +291,7 @@
 .lg .lines p[id] .hf{display:block}
 .lg .lines p[id] .hf+.hf{padding-inline-start:2em}
 .lg .lines p[id].lb{text-align:center;padding-inline-start:0;text-indent:0;margin-bottom:.125rem}
-.lg{min-height:0;background:var(--bg)}
+.lg{min-height:0;background:transparent}
 .lg footer{padding-bottom:calc(var(--tab-h) + 1.5rem)}
 .lg .strip{top:3rem}
 .lg .vh{flex-wrap:wrap;gap:.5rem}
@@ -301,3 +301,5 @@
 .lg .ln{font-size:.875rem}
 .lg .units,.lg .units li{min-width:0;overflow-wrap:anywhere}
 .lg a.xr{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.lg .note a,.lg .meta a,.lg .status a{display:inline-flex;align-items:center;min-height:44px}
+.lg h1[lang=hi]{line-height:1.65}
