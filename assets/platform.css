@@ -199,3 +199,7 @@ html[data-ui=hi] a.topic .t,html[data-ui=hi] a.topic .b,html[data-ui=hi] .newcar
 .acct:not([data-t]) ul.plain{padding-left:1.25rem}
 .acct:not([data-t]) ul.plain li{margin:0 0 .75rem;font-size:1.0625rem}
 html[data-ui=hi] .acct:not([data-t])>p:first-child{line-height:1.7}
+/* Devanagari headings need more line height (>= 1.65) */
+html[data-ui=hi] h1{line-height:1.65}
+html[data-ui=hi] .hero .panel h1{line-height:1.45;padding-top:.25rem}
+.tipbox:lang(hi),html[data-ui=hi] .tipbox{line-height:1.7}
