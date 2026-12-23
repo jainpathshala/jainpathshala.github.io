@@ -289,8 +289,10 @@
 .lg .lines p[id]:has(.hf){padding-inline-start:0;text-indent:0;text-align:center}
 .lg .lines p[id]:has(.hf):not(.end){margin-bottom:.25rem}
 .lg .lines p[id] .hf{display:block}
-.lg .lines p[id] .hf+.hf{padding-inline-start:2em}
+.lg .lines p[id] .hf+.hf{padding-inline-start:0}
 .lg .lines p[id].lb{text-align:center;padding-inline-start:0;text-indent:0;margin-bottom:.125rem}
+.lg .lines:has(.hf,.lb) p[id]:not(.h):not(.r){text-align:center;padding-inline-start:0;text-indent:0;text-wrap:balance}
+.lg .lines:has(.hf,.lb) p[id]:not(.h):not(.r):not(.end):not(:has(.hf)){margin-bottom:.25rem}
 .lg{min-height:0;background:transparent}
 .lg main,.lg footer{max-width:var(--w)}
 .lg .sources li>b>a{vertical-align:top}
