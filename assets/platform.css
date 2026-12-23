@@ -231,3 +231,5 @@ body>main>h1:first-child{position:relative;margin:-1rem 0 1rem;padding:1.25rem 0
 body>main>h1:first-child::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:calc(50% - 50vw);width:100vw;background:var(--tint)}
 .acct[data-t],.keep{background:var(--surface)}
 .keep{border-top:0;padding:.5rem 1rem 1rem;border-radius:var(--r)}
+
+[hidden]{display:none!important}.resume{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap}.btn.primary{background:var(--accent);color:var(--on-accent);border-color:var(--accent);font-weight:600}.btn.small{min-height:44px;padding:0 .85rem;font-size:.875rem;background:transparent}

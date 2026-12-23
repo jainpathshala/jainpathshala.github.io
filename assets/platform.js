@@ -40,7 +40,7 @@
     var pr = d.querySelector('[data-progress]'); if (pr && ls.length) pr.textContent = n + ' / ' + ls.length;
     var pt = d.querySelectorAll('.lp .pt'); if (pt.length && ls.length) { var on = Math.floor(pt.length * n / ls.length); [].forEach.call(pt, function (x, i) { x.classList.toggle('on', i < on); }); }
     var td = d.querySelector('[data-today]'); if (td && !td.dataset.set) { var li = td.children; if (li.length) { td.dataset.set = '1'; var pick = -1; [].forEach.call(li, function (x, i) { if (pick < 0 && dn.indexOf(x.firstChild.getAttribute('href').replace('.html', '')) < 0) pick = i; }); if (pick < 0) pick = Math.floor(Date.now() / 86400000) % li.length; li[pick].hidden = false; td.parentNode.hidden = false; } }
-    var c = d.querySelector('[data-continue]'); if (c && last) { c.href = last + '.html'; c.hidden = false; }
+    var c = d.querySelector('[data-continue]'); if (c && last) { c.href = last + '.html'; var rs = d.querySelector('[data-resume]'); if (rs) rs.hidden = false; var nh = d.querySelector('[data-newhere]'); if (nh) nh.hidden = true; }
   }
   d.addEventListener('click', function (ev) {
     var b = ev.target.closest('[data-done]');
