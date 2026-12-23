@@ -68,10 +68,13 @@
     if (!reduce) spin += dt * (moving ? 1.6 : .22);
     draw(); window.requestAnimationFrame(frame);
   }
+  function hi() { return document.documentElement.getAttribute("data-ui") === "hi"; }
+  function nm(n) { return n.n + ". " + (hi() ? n.hi : n.name); }
   function show() {
-    var n = N[cur]; $("ptag").textContent = n.tag; $("ptitle").textContent = n.n + ". " + n.name + " (" + n.hi + ")"; $("plen").textContent = "Length: " + n.length;
+    var o = N[cur], n = hi() && o.h ? o.h : o; $("ptag").textContent = n.tag; $("ptitle").textContent = hi() ? nm(o) : nm(o) + " (" + o.hi + ")"; $("plen").textContent = (hi() ? "अवधि: " : "Length: ") + n.length;
+    $("panel").lang = hi() ? "hi" : "en";
     var ul = $("pfacts"); ul.textContent = ""; n.facts.forEach(function (f) { var li = document.createElement("li"); li.textContent = f; ul.appendChild(li); });
-    $("ptext").textContent = n.text; $("lab").textContent = n.n + ". " + n.name + (cur === 4 ? "  \u00B7  now" : "");
+    $("ptext").textContent = n.text; $("lab").textContent = nm(o) + (cur === 4 ? "  \u00B7  " + (hi() ? "अभी" : "now") : "");
     [].forEach.call(document.querySelectorAll(".tcard"), function (b, k) { b.setAttribute("aria-pressed", k === cur ? "true" : "false"); });
     var on = document.querySelector('.tcard[aria-pressed="true"]'); if (on && on.scrollIntoView) on.scrollIntoView({ inline: "center", block: "nearest", behavior: reduce ? "auto" : "smooth" });
   }
@@ -79,11 +82,12 @@
     if (byUser) userTouched = true; cur = ((i % 12) + 12) % 12; rotT = target(); if (reduce) { rot = rotT; draw(); } show();
   }
   var strip = $("strip3d");
-  N.forEach(function (n, i) {
+  function cards() { strip.textContent = ""; N.forEach(function (n, i) {
     var b = document.createElement("button"); b.type = "button"; b.className = "tcard"; b.style.borderTopColor = n.fill;
-    var a = document.createElement("b"); a.textContent = n.n + ". " + n.name; var c = document.createElement("span"); c.textContent = n.length;
+    var a = document.createElement("b"); a.textContent = nm(n); var c = document.createElement("span"); c.textContent = (hi() && n.h ? n.h : n).length;
     b.appendChild(a); b.appendChild(c); b.addEventListener("click", function () { go(i, true); }); strip.appendChild(b);
-  });
+  }); }
+  cards();
   $("prev").addEventListener("click", function () { go(cur - 1, true); }); $("next").addEventListener("click", function () { go(cur + 1, true); });
   document.addEventListener("keydown", function (e) {
     if (e.target.closest && e.target.closest("dialog")) return;
@@ -92,9 +96,11 @@
   var dx = null; cv.addEventListener("pointerdown", function (e) { dx = e.clientX; userTouched = true; });
   cv.addEventListener("pointermove", function (e) { if (dx === null) return; var d = e.clientX - dx; if (Math.abs(d) > 36) { go(cur + (d < 0 ? 1 : -1), true); dx = e.clientX; } });
   ["pointerup", "pointercancel", "pointerleave"].forEach(function (t) { cv.addEventListener(t, function () { dx = null; }); });
-  $("listbtn").addEventListener("click", function () { var p = $("plain"); p.hidden = !p.hidden; this.textContent = p.hidden ? "Show as a plain list" : "Hide the plain list"; });
+  function lbl() { var h = $("plain").hidden; $("listbtn").textContent = hi() ? (h ? "सादी सूची दिखाएँ" : "सादी सूची छिपाएँ") : h ? "Show as a plain list" : "Hide the plain list"; }
+  $("listbtn").addEventListener("click", function () { var p = $("plain"); p.hidden = !p.hidden; lbl(); });
+  new MutationObserver(function () { cards(); show(); lbl(); }).observe(document.documentElement, { attributes: true, attributeFilter: ["data-ui"] });
   window.addEventListener("resize", size);
-  rotT = rot = 90 - (0 + .5) * SEG; cur = 0; show(); size();
+  rotT = rot = 90 - (0 + .5) * SEG; cur = 0; show(); lbl(); size();
   if (reduce) { cur = 4; rotT = rot = target(); show(); draw(); return; }
   // opening run: the twelve periods sweep past, then settle on the present one
   var step = 0, iv = window.setInterval(function () {
