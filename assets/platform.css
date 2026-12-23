@@ -203,3 +203,4 @@ html[data-ui=hi] .acct:not([data-t])>p:first-child{line-height:1.7}
 html[data-ui=hi] h1{line-height:1.65}
 html[data-ui=hi] .hero .panel h1{line-height:1.45;padding-top:.25rem}
 .tipbox:lang(hi),html[data-ui=hi] .tipbox{line-height:1.7}
+nav a:lang(hi),nav [lang=hi]{line-height:1.7}
