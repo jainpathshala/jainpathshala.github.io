@@ -17,7 +17,7 @@
     for (var i = 0; i < toks.length; i++) {
       var t = toks[i], sc = 0;
       var tw = words(d.ft), aw = words(d.fa), k;
-      for (k = 0; k < tw.length; k++) { if (tw[k] === t) sc = Math.max(sc, 14); else if (tw[k].indexOf(t) === 0) sc = Math.max(sc, 11); }
+      for (k = 0; k < tw.length; k++) { if (tw[k] === t) sc = Math.max(sc, k === 0 ? 24 : 20); else if (tw[k].indexOf(t) === 0) sc = Math.max(sc, 11); }
       for (k = 0; k < aw.length; k++) { if (aw[k] === t) sc = Math.max(sc, 12); else if (aw[k].indexOf(t) === 0) sc = Math.max(sc, 10); }
       if (!sc && d.ft.indexOf(t) > -1) sc = 6;
       if (!sc && d.fa.indexOf(t) > -1) sc = 5;

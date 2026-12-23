@@ -234,3 +234,4 @@ body>main>h1:first-child::before{content:"";position:absolute;z-index:-1;top:0;b
 
 [hidden]{display:none!important}.resume{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap}.btn.primary{background:var(--accent);color:var(--on-accent);border-color:var(--accent);font-weight:600}.btn.small{min-height:44px;padding:0 .85rem;font-size:.875rem;background:transparent}
 .tip.dismissed .tipbox{display:none!important}
+.hero .credit a{display:inline-block;padding:.8rem 0}
