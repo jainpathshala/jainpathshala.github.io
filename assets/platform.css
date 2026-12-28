@@ -239,3 +239,7 @@ body>main>h1:first-child::before{content:"";position:absolute;z-index:-1;top:0;b
 .ph.tall img{max-width:18rem;margin:0 auto}
 .ph figcaption{margin-top:.75rem;font-size:.875rem;color:var(--label-2)}
 .ph.tall figcaption{max-width:18rem;margin-inline:auto}
+.ph-open{display:block;touch-action:manipulation}
+.ph-hint{white-space:nowrap}
+.ph.big img{max-width:none;width:100%}
+.ph.big.tall img{max-width:none}
